@@ -1,0 +1,2336 @@
+{
+  "info" : {
+    "name" : "global-document-verification Postman Collection",
+    "description" : "# Introduction\nThis API can be used for document verification \n\n\nOpenAPI version: v3.1",
+    "schema" : "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "auth" : {
+    "type" : "bearer",
+    "bearer" : [ {
+      "key" : "token",
+      "value" : "{{accessToken}}",
+      "type" : "string"
+    } ]
+  },
+  "variable" : [ {
+    "key" : "baseUrl",
+    "value" : "https://api.devsandbox.equifax.com/business/global-docs-verification/v1",
+    "type" : "string",
+    "description" : "Override with the base URL of the deployed Apigee proxy."
+  }, {
+    "key" : "accessToken",
+    "value" : "",
+    "type" : "string"
+  }, {
+    "key" : "efx-client-correlationId",
+    "value" : "",
+    "type" : "string",
+    "description" : "In addition to authentication headers, All requests must include the correlationId."
+  } ],
+  "item" : [ {
+    "name" : "Document-verification-initiate",
+    "request" : {
+      "method" : "POST",
+      "description" : "Responses:\n- 200: OK\n- 400: Bad Request\n- 401: UnAuthorized\n- 404: Not Found\n- 415: Payload Format is in an Unsupported Format.\n- 422: Unprocessable Entity\n- 429: Exceeded the maximum number of requests within a specified time frame.\n- 500: Internal Server Error\n- 501: Not-implemented - Specified resource is not implemented.\n- 503: Service UnAvailable\n- 504: Gateway Timeout",
+      "header" : [ {
+        "key" : "efx-client-correlationId",
+        "value" : "{{efx-client-correlationId}}",
+        "type" : "text",
+        "disabled" : false,
+        "description" : "In addition to authentication headers, All requests must include the correlationId."
+      }, {
+        "key" : "Content-Type",
+        "value" : "application/json",
+        "type" : "text"
+      } ],
+      "body" : {
+        "mode" : "raw",
+        "raw" : "{\"tenantId\":\"Equifax\",\"applicationId\":\"Equifax\",\"consumerId\":\"3e14c589921981bcaeb03e29a97a1023\",\"referenceTransactionId\":\"fdkjs543-asdf23wdfs-asdf2\",\"identity\":{\"contact\":{\"countryCode\":1,\"phone\":1231231234}}}",
+        "options" : {
+          "raw" : {
+            "language" : "json"
+          }
+        }
+      },
+      "url" : {
+        "raw" : "{{baseUrl}}/initiate",
+        "host" : [ "{{baseUrl}}" ],
+        "path" : [ "initiate" ]
+      }
+    },
+    "response" : [ {
+      "name" : "200 OK",
+      "originalRequest" : {
+        "method" : "POST",
+        "description" : "Responses:\n- 200: OK\n- 400: Bad Request\n- 401: UnAuthorized\n- 404: Not Found\n- 415: Payload Format is in an Unsupported Format.\n- 422: Unprocessable Entity\n- 429: Exceeded the maximum number of requests within a specified time frame.\n- 500: Internal Server Error\n- 501: Not-implemented - Specified resource is not implemented.\n- 503: Service UnAvailable\n- 504: Gateway Timeout",
+        "header" : [ {
+          "key" : "efx-client-correlationId",
+          "value" : "{{efx-client-correlationId}}",
+          "type" : "text",
+          "disabled" : false,
+          "description" : "In addition to authentication headers, All requests must include the correlationId."
+        }, {
+          "key" : "Content-Type",
+          "value" : "application/json",
+          "type" : "text"
+        } ],
+        "body" : {
+          "mode" : "raw",
+          "raw" : "{\"tenantId\":\"Equifax\",\"applicationId\":\"Equifax\",\"consumerId\":\"3e14c589921981bcaeb03e29a97a1023\",\"referenceTransactionId\":\"fdkjs543-asdf23wdfs-asdf2\",\"identity\":{\"contact\":{\"countryCode\":1,\"phone\":1231231234}}}",
+          "options" : {
+            "raw" : {
+              "language" : "json"
+            }
+          }
+        },
+        "url" : {
+          "raw" : "{{baseUrl}}/initiate",
+          "host" : [ "{{baseUrl}}" ],
+          "path" : [ "initiate" ]
+        }
+      },
+      "status" : "OK",
+      "code" : 200,
+      "_postman_previewlanguage" : "json",
+      "header" : [ {
+        "key" : "Content-Type",
+        "value" : "application/json"
+      } ],
+      "body" : "{\"consumerId\":\"3e14c589921981bcaeb03e29a97a1023\",\"referenceTransactionId\":\"fdkjs543-asdf23wdfs-asdf23\",\"result\":{\"message\":\"DELIVERED\"}}"
+    }, {
+      "name" : "400 Bad Request",
+      "originalRequest" : {
+        "method" : "POST",
+        "description" : "Responses:\n- 200: OK\n- 400: Bad Request\n- 401: UnAuthorized\n- 404: Not Found\n- 415: Payload Format is in an Unsupported Format.\n- 422: Unprocessable Entity\n- 429: Exceeded the maximum number of requests within a specified time frame.\n- 500: Internal Server Error\n- 501: Not-implemented - Specified resource is not implemented.\n- 503: Service UnAvailable\n- 504: Gateway Timeout",
+        "header" : [ {
+          "key" : "efx-client-correlationId",
+          "value" : "{{efx-client-correlationId}}",
+          "type" : "text",
+          "disabled" : false,
+          "description" : "In addition to authentication headers, All requests must include the correlationId."
+        }, {
+          "key" : "Content-Type",
+          "value" : "application/json",
+          "type" : "text"
+        } ],
+        "body" : {
+          "mode" : "raw",
+          "raw" : "{\"tenantId\":\"Equifax\",\"applicationId\":\"Equifax\",\"consumerId\":\"3e14c589921981bcaeb03e29a97a1023\",\"referenceTransactionId\":\"fdkjs543-asdf23wdfs-asdf2\",\"identity\":{\"contact\":{\"countryCode\":1,\"phone\":1231231234}}}",
+          "options" : {
+            "raw" : {
+              "language" : "json"
+            }
+          }
+        },
+        "url" : {
+          "raw" : "{{baseUrl}}/initiate",
+          "host" : [ "{{baseUrl}}" ],
+          "path" : [ "initiate" ]
+        }
+      },
+      "status" : "Bad Request",
+      "code" : 400,
+      "_postman_previewlanguage" : "json",
+      "header" : [ {
+        "key" : "Content-Type",
+        "value" : "application/json"
+      } ],
+      "body" : "{\"efxErrorCode\":1.5,\"description\":\"sample\"}"
+    }, {
+      "name" : "401 UnAuthorized",
+      "originalRequest" : {
+        "method" : "POST",
+        "description" : "Responses:\n- 200: OK\n- 400: Bad Request\n- 401: UnAuthorized\n- 404: Not Found\n- 415: Payload Format is in an Unsupported Format.\n- 422: Unprocessable Entity\n- 429: Exceeded the maximum number of requests within a specified time frame.\n- 500: Internal Server Error\n- 501: Not-implemented - Specified resource is not implemented.\n- 503: Service UnAvailable\n- 504: Gateway Timeout",
+        "header" : [ {
+          "key" : "efx-client-correlationId",
+          "value" : "{{efx-client-correlationId}}",
+          "type" : "text",
+          "disabled" : false,
+          "description" : "In addition to authentication headers, All requests must include the correlationId."
+        }, {
+          "key" : "Content-Type",
+          "value" : "application/json",
+          "type" : "text"
+        } ],
+        "body" : {
+          "mode" : "raw",
+          "raw" : "{\"tenantId\":\"Equifax\",\"applicationId\":\"Equifax\",\"consumerId\":\"3e14c589921981bcaeb03e29a97a1023\",\"referenceTransactionId\":\"fdkjs543-asdf23wdfs-asdf2\",\"identity\":{\"contact\":{\"countryCode\":1,\"phone\":1231231234}}}",
+          "options" : {
+            "raw" : {
+              "language" : "json"
+            }
+          }
+        },
+        "url" : {
+          "raw" : "{{baseUrl}}/initiate",
+          "host" : [ "{{baseUrl}}" ],
+          "path" : [ "initiate" ]
+        }
+      },
+      "status" : "UnAuthorized",
+      "code" : 401,
+      "_postman_previewlanguage" : "json",
+      "header" : [ {
+        "key" : "Content-Type",
+        "value" : "application/json"
+      } ],
+      "body" : "{\"efxErrorCode\":1.5,\"description\":\"sample\"}"
+    }, {
+      "name" : "404 Not Found",
+      "originalRequest" : {
+        "method" : "POST",
+        "description" : "Responses:\n- 200: OK\n- 400: Bad Request\n- 401: UnAuthorized\n- 404: Not Found\n- 415: Payload Format is in an Unsupported Format.\n- 422: Unprocessable Entity\n- 429: Exceeded the maximum number of requests within a specified time frame.\n- 500: Internal Server Error\n- 501: Not-implemented - Specified resource is not implemented.\n- 503: Service UnAvailable\n- 504: Gateway Timeout",
+        "header" : [ {
+          "key" : "efx-client-correlationId",
+          "value" : "{{efx-client-correlationId}}",
+          "type" : "text",
+          "disabled" : false,
+          "description" : "In addition to authentication headers, All requests must include the correlationId."
+        }, {
+          "key" : "Content-Type",
+          "value" : "application/json",
+          "type" : "text"
+        } ],
+        "body" : {
+          "mode" : "raw",
+          "raw" : "{\"tenantId\":\"Equifax\",\"applicationId\":\"Equifax\",\"consumerId\":\"3e14c589921981bcaeb03e29a97a1023\",\"referenceTransactionId\":\"fdkjs543-asdf23wdfs-asdf2\",\"identity\":{\"contact\":{\"countryCode\":1,\"phone\":1231231234}}}",
+          "options" : {
+            "raw" : {
+              "language" : "json"
+            }
+          }
+        },
+        "url" : {
+          "raw" : "{{baseUrl}}/initiate",
+          "host" : [ "{{baseUrl}}" ],
+          "path" : [ "initiate" ]
+        }
+      },
+      "status" : "Not Found",
+      "code" : 404,
+      "_postman_previewlanguage" : "json",
+      "header" : [ {
+        "key" : "Content-Type",
+        "value" : "application/json"
+      } ],
+      "body" : "{\"efxErrorCode\":1.5,\"description\":\"sample\"}"
+    }, {
+      "name" : "415 Payload Format is in an Unsupported Format.",
+      "originalRequest" : {
+        "method" : "POST",
+        "description" : "Responses:\n- 200: OK\n- 400: Bad Request\n- 401: UnAuthorized\n- 404: Not Found\n- 415: Payload Format is in an Unsupported Format.\n- 422: Unprocessable Entity\n- 429: Exceeded the maximum number of requests within a specified time frame.\n- 500: Internal Server Error\n- 501: Not-implemented - Specified resource is not implemented.\n- 503: Service UnAvailable\n- 504: Gateway Timeout",
+        "header" : [ {
+          "key" : "efx-client-correlationId",
+          "value" : "{{efx-client-correlationId}}",
+          "type" : "text",
+          "disabled" : false,
+          "description" : "In addition to authentication headers, All requests must include the correlationId."
+        }, {
+          "key" : "Content-Type",
+          "value" : "application/json",
+          "type" : "text"
+        } ],
+        "body" : {
+          "mode" : "raw",
+          "raw" : "{\"tenantId\":\"Equifax\",\"applicationId\":\"Equifax\",\"consumerId\":\"3e14c589921981bcaeb03e29a97a1023\",\"referenceTransactionId\":\"fdkjs543-asdf23wdfs-asdf2\",\"identity\":{\"contact\":{\"countryCode\":1,\"phone\":1231231234}}}",
+          "options" : {
+            "raw" : {
+              "language" : "json"
+            }
+          }
+        },
+        "url" : {
+          "raw" : "{{baseUrl}}/initiate",
+          "host" : [ "{{baseUrl}}" ],
+          "path" : [ "initiate" ]
+        }
+      },
+      "status" : "Payload Format is in an Unsupported Format.",
+      "code" : 415,
+      "_postman_previewlanguage" : "json",
+      "header" : [ {
+        "key" : "Content-Type",
+        "value" : "application/json"
+      } ],
+      "body" : "{\"efxErrorCode\":1.5,\"description\":\"sample\"}"
+    }, {
+      "name" : "422 Unprocessable Entity",
+      "originalRequest" : {
+        "method" : "POST",
+        "description" : "Responses:\n- 200: OK\n- 400: Bad Request\n- 401: UnAuthorized\n- 404: Not Found\n- 415: Payload Format is in an Unsupported Format.\n- 422: Unprocessable Entity\n- 429: Exceeded the maximum number of requests within a specified time frame.\n- 500: Internal Server Error\n- 501: Not-implemented - Specified resource is not implemented.\n- 503: Service UnAvailable\n- 504: Gateway Timeout",
+        "header" : [ {
+          "key" : "efx-client-correlationId",
+          "value" : "{{efx-client-correlationId}}",
+          "type" : "text",
+          "disabled" : false,
+          "description" : "In addition to authentication headers, All requests must include the correlationId."
+        }, {
+          "key" : "Content-Type",
+          "value" : "application/json",
+          "type" : "text"
+        } ],
+        "body" : {
+          "mode" : "raw",
+          "raw" : "{\"tenantId\":\"Equifax\",\"applicationId\":\"Equifax\",\"consumerId\":\"3e14c589921981bcaeb03e29a97a1023\",\"referenceTransactionId\":\"fdkjs543-asdf23wdfs-asdf2\",\"identity\":{\"contact\":{\"countryCode\":1,\"phone\":1231231234}}}",
+          "options" : {
+            "raw" : {
+              "language" : "json"
+            }
+          }
+        },
+        "url" : {
+          "raw" : "{{baseUrl}}/initiate",
+          "host" : [ "{{baseUrl}}" ],
+          "path" : [ "initiate" ]
+        }
+      },
+      "status" : "Unprocessable Entity",
+      "code" : 422,
+      "_postman_previewlanguage" : "json",
+      "header" : [ {
+        "key" : "Content-Type",
+        "value" : "application/json"
+      } ],
+      "body" : "{\"efxErrorCode\":422,\"description\":\"Please refer to additionalErrorDetails\",\"additionalErrorDetails\":{\"erroCode\":\"TFA_VALIDATION_ERROR\",\"developerMessage\":\"BAD Request\",\"errorType\":\"The field 'consumerID' should satisfy the condition: must not be null\"}}"
+    }, {
+      "name" : "429 Exceeded the maximum number of requests within a specified time frame.",
+      "originalRequest" : {
+        "method" : "POST",
+        "description" : "Responses:\n- 200: OK\n- 400: Bad Request\n- 401: UnAuthorized\n- 404: Not Found\n- 415: Payload Format is in an Unsupported Format.\n- 422: Unprocessable Entity\n- 429: Exceeded the maximum number of requests within a specified time frame.\n- 500: Internal Server Error\n- 501: Not-implemented - Specified resource is not implemented.\n- 503: Service UnAvailable\n- 504: Gateway Timeout",
+        "header" : [ {
+          "key" : "efx-client-correlationId",
+          "value" : "{{efx-client-correlationId}}",
+          "type" : "text",
+          "disabled" : false,
+          "description" : "In addition to authentication headers, All requests must include the correlationId."
+        }, {
+          "key" : "Content-Type",
+          "value" : "application/json",
+          "type" : "text"
+        } ],
+        "body" : {
+          "mode" : "raw",
+          "raw" : "{\"tenantId\":\"Equifax\",\"applicationId\":\"Equifax\",\"consumerId\":\"3e14c589921981bcaeb03e29a97a1023\",\"referenceTransactionId\":\"fdkjs543-asdf23wdfs-asdf2\",\"identity\":{\"contact\":{\"countryCode\":1,\"phone\":1231231234}}}",
+          "options" : {
+            "raw" : {
+              "language" : "json"
+            }
+          }
+        },
+        "url" : {
+          "raw" : "{{baseUrl}}/initiate",
+          "host" : [ "{{baseUrl}}" ],
+          "path" : [ "initiate" ]
+        }
+      },
+      "status" : "Exceeded the maximum number of requests within a specified time frame.",
+      "code" : 429,
+      "_postman_previewlanguage" : "json",
+      "header" : [ {
+        "key" : "Content-Type",
+        "value" : "application/json"
+      } ],
+      "body" : "{\"efxErrorCode\":1.5,\"description\":\"sample\"}"
+    }, {
+      "name" : "500 Internal Server Error",
+      "originalRequest" : {
+        "method" : "POST",
+        "description" : "Responses:\n- 200: OK\n- 400: Bad Request\n- 401: UnAuthorized\n- 404: Not Found\n- 415: Payload Format is in an Unsupported Format.\n- 422: Unprocessable Entity\n- 429: Exceeded the maximum number of requests within a specified time frame.\n- 500: Internal Server Error\n- 501: Not-implemented - Specified resource is not implemented.\n- 503: Service UnAvailable\n- 504: Gateway Timeout",
+        "header" : [ {
+          "key" : "efx-client-correlationId",
+          "value" : "{{efx-client-correlationId}}",
+          "type" : "text",
+          "disabled" : false,
+          "description" : "In addition to authentication headers, All requests must include the correlationId."
+        }, {
+          "key" : "Content-Type",
+          "value" : "application/json",
+          "type" : "text"
+        } ],
+        "body" : {
+          "mode" : "raw",
+          "raw" : "{\"tenantId\":\"Equifax\",\"applicationId\":\"Equifax\",\"consumerId\":\"3e14c589921981bcaeb03e29a97a1023\",\"referenceTransactionId\":\"fdkjs543-asdf23wdfs-asdf2\",\"identity\":{\"contact\":{\"countryCode\":1,\"phone\":1231231234}}}",
+          "options" : {
+            "raw" : {
+              "language" : "json"
+            }
+          }
+        },
+        "url" : {
+          "raw" : "{{baseUrl}}/initiate",
+          "host" : [ "{{baseUrl}}" ],
+          "path" : [ "initiate" ]
+        }
+      },
+      "status" : "Internal Server Error",
+      "code" : 500,
+      "_postman_previewlanguage" : "json",
+      "header" : [ {
+        "key" : "Content-Type",
+        "value" : "application/json"
+      } ],
+      "body" : "{\"efxErrorCode\":1.5,\"description\":\"sample\"}"
+    }, {
+      "name" : "501 Not-implemented - Specified resource is not implemented.",
+      "originalRequest" : {
+        "method" : "POST",
+        "description" : "Responses:\n- 200: OK\n- 400: Bad Request\n- 401: UnAuthorized\n- 404: Not Found\n- 415: Payload Format is in an Unsupported Format.\n- 422: Unprocessable Entity\n- 429: Exceeded the maximum number of requests within a specified time frame.\n- 500: Internal Server Error\n- 501: Not-implemented - Specified resource is not implemented.\n- 503: Service UnAvailable\n- 504: Gateway Timeout",
+        "header" : [ {
+          "key" : "efx-client-correlationId",
+          "value" : "{{efx-client-correlationId}}",
+          "type" : "text",
+          "disabled" : false,
+          "description" : "In addition to authentication headers, All requests must include the correlationId."
+        }, {
+          "key" : "Content-Type",
+          "value" : "application/json",
+          "type" : "text"
+        } ],
+        "body" : {
+          "mode" : "raw",
+          "raw" : "{\"tenantId\":\"Equifax\",\"applicationId\":\"Equifax\",\"consumerId\":\"3e14c589921981bcaeb03e29a97a1023\",\"referenceTransactionId\":\"fdkjs543-asdf23wdfs-asdf2\",\"identity\":{\"contact\":{\"countryCode\":1,\"phone\":1231231234}}}",
+          "options" : {
+            "raw" : {
+              "language" : "json"
+            }
+          }
+        },
+        "url" : {
+          "raw" : "{{baseUrl}}/initiate",
+          "host" : [ "{{baseUrl}}" ],
+          "path" : [ "initiate" ]
+        }
+      },
+      "status" : "Not-implemented - Specified resource is not implemented.",
+      "code" : 501,
+      "_postman_previewlanguage" : "json",
+      "header" : [ {
+        "key" : "Content-Type",
+        "value" : "application/json"
+      } ],
+      "body" : "{\"efxErrorCode\":1.5,\"description\":\"sample\"}"
+    }, {
+      "name" : "503 Service UnAvailable",
+      "originalRequest" : {
+        "method" : "POST",
+        "description" : "Responses:\n- 200: OK\n- 400: Bad Request\n- 401: UnAuthorized\n- 404: Not Found\n- 415: Payload Format is in an Unsupported Format.\n- 422: Unprocessable Entity\n- 429: Exceeded the maximum number of requests within a specified time frame.\n- 500: Internal Server Error\n- 501: Not-implemented - Specified resource is not implemented.\n- 503: Service UnAvailable\n- 504: Gateway Timeout",
+        "header" : [ {
+          "key" : "efx-client-correlationId",
+          "value" : "{{efx-client-correlationId}}",
+          "type" : "text",
+          "disabled" : false,
+          "description" : "In addition to authentication headers, All requests must include the correlationId."
+        }, {
+          "key" : "Content-Type",
+          "value" : "application/json",
+          "type" : "text"
+        } ],
+        "body" : {
+          "mode" : "raw",
+          "raw" : "{\"tenantId\":\"Equifax\",\"applicationId\":\"Equifax\",\"consumerId\":\"3e14c589921981bcaeb03e29a97a1023\",\"referenceTransactionId\":\"fdkjs543-asdf23wdfs-asdf2\",\"identity\":{\"contact\":{\"countryCode\":1,\"phone\":1231231234}}}",
+          "options" : {
+            "raw" : {
+              "language" : "json"
+            }
+          }
+        },
+        "url" : {
+          "raw" : "{{baseUrl}}/initiate",
+          "host" : [ "{{baseUrl}}" ],
+          "path" : [ "initiate" ]
+        }
+      },
+      "status" : "Service UnAvailable",
+      "code" : 503,
+      "_postman_previewlanguage" : "json",
+      "header" : [ {
+        "key" : "Content-Type",
+        "value" : "application/json"
+      } ],
+      "body" : "{\"efxErrorCode\":1.5,\"description\":\"sample\"}"
+    }, {
+      "name" : "504 Gateway Timeout",
+      "originalRequest" : {
+        "method" : "POST",
+        "description" : "Responses:\n- 200: OK\n- 400: Bad Request\n- 401: UnAuthorized\n- 404: Not Found\n- 415: Payload Format is in an Unsupported Format.\n- 422: Unprocessable Entity\n- 429: Exceeded the maximum number of requests within a specified time frame.\n- 500: Internal Server Error\n- 501: Not-implemented - Specified resource is not implemented.\n- 503: Service UnAvailable\n- 504: Gateway Timeout",
+        "header" : [ {
+          "key" : "efx-client-correlationId",
+          "value" : "{{efx-client-correlationId}}",
+          "type" : "text",
+          "disabled" : false,
+          "description" : "In addition to authentication headers, All requests must include the correlationId."
+        }, {
+          "key" : "Content-Type",
+          "value" : "application/json",
+          "type" : "text"
+        } ],
+        "body" : {
+          "mode" : "raw",
+          "raw" : "{\"tenantId\":\"Equifax\",\"applicationId\":\"Equifax\",\"consumerId\":\"3e14c589921981bcaeb03e29a97a1023\",\"referenceTransactionId\":\"fdkjs543-asdf23wdfs-asdf2\",\"identity\":{\"contact\":{\"countryCode\":1,\"phone\":1231231234}}}",
+          "options" : {
+            "raw" : {
+              "language" : "json"
+            }
+          }
+        },
+        "url" : {
+          "raw" : "{{baseUrl}}/initiate",
+          "host" : [ "{{baseUrl}}" ],
+          "path" : [ "initiate" ]
+        }
+      },
+      "status" : "Gateway Timeout",
+      "code" : 504,
+      "_postman_previewlanguage" : "json",
+      "header" : [ {
+        "key" : "Content-Type",
+        "value" : "application/json"
+      } ],
+      "body" : "{\"efxErrorCode\":1.5,\"description\":\"sample\"}"
+    } ]
+  }, {
+    "name" : "Document-verification-status",
+    "request" : {
+      "method" : "POST",
+      "description" : "Responses:\n- 200: OK\n- 400: Bad Request\n- 401: UnAuthorized\n- 404: Not Found\n- 415: Payload Format is in an Unsupported Format.\n- 422: Unprocessable Entity\n- 429: Exceeded the maximum number of requests within a specified time frame.\n- 500: Internal Server Error\n- 501: Not-implemented - Specified resource is not implemented.\n- 503: Service UnAvailable\n- 504: Gateway Timeout",
+      "header" : [ {
+        "key" : "efx-client-correlationId",
+        "value" : "{{efx-client-correlationId}}",
+        "type" : "text",
+        "disabled" : false,
+        "description" : "In addition to authentication headers, All requests must include the correlationId."
+      }, {
+        "key" : "Content-Type",
+        "value" : "application/json",
+        "type" : "text"
+      } ],
+      "body" : {
+        "mode" : "raw",
+        "raw" : "{\"tenantId\":\"equfiaxTest\",\"applicationId\":\"rome\",\"consumerId\":\"3e14c589921981bcaeb03e29a97a1023\",\"referenceTransactionId\":\"re555-899-aeb0373-54kgfgk\"}",
+        "options" : {
+          "raw" : {
+            "language" : "json"
+          }
+        }
+      },
+      "url" : {
+        "raw" : "{{baseUrl}}/status",
+        "host" : [ "{{baseUrl}}" ],
+        "path" : [ "status" ]
+      }
+    },
+    "response" : [ {
+      "name" : "200 OK",
+      "originalRequest" : {
+        "method" : "POST",
+        "description" : "Responses:\n- 200: OK\n- 400: Bad Request\n- 401: UnAuthorized\n- 404: Not Found\n- 415: Payload Format is in an Unsupported Format.\n- 422: Unprocessable Entity\n- 429: Exceeded the maximum number of requests within a specified time frame.\n- 500: Internal Server Error\n- 501: Not-implemented - Specified resource is not implemented.\n- 503: Service UnAvailable\n- 504: Gateway Timeout",
+        "header" : [ {
+          "key" : "efx-client-correlationId",
+          "value" : "{{efx-client-correlationId}}",
+          "type" : "text",
+          "disabled" : false,
+          "description" : "In addition to authentication headers, All requests must include the correlationId."
+        }, {
+          "key" : "Content-Type",
+          "value" : "application/json",
+          "type" : "text"
+        } ],
+        "body" : {
+          "mode" : "raw",
+          "raw" : "{\"tenantId\":\"equfiaxTest\",\"applicationId\":\"rome\",\"consumerId\":\"3e14c589921981bcaeb03e29a97a1023\",\"referenceTransactionId\":\"re555-899-aeb0373-54kgfgk\"}",
+          "options" : {
+            "raw" : {
+              "language" : "json"
+            }
+          }
+        },
+        "url" : {
+          "raw" : "{{baseUrl}}/status",
+          "host" : [ "{{baseUrl}}" ],
+          "path" : [ "status" ]
+        }
+      },
+      "status" : "OK",
+      "code" : 200,
+      "_postman_previewlanguage" : "json",
+      "header" : [ {
+        "key" : "Content-Type",
+        "value" : "application/json"
+      } ],
+      "body" : "{\"consumerId\":\"3e14c589921981bcaeb03e29a97a1023\",\"referenceTransactionId\":\"fdkjs543-asdf23wdfs-asdf2\",\"timestamp\":\"2023-02-16T14:25:00.572Z\",\"details\":[{\"key\":\"documentTrust\",\"value\":\"Y\"}],\"documentDetails\":{\"identifyingNumber\":\"123456789\",\"issuer\":\"GA\",\"issuedDate\":\"12/01/2016\",\"expirationDate\":\"12/01/2022\",\"firstName\":\"driverFirstName\",\"middleName\":\"driverMiddleName\",\"lastName\":\"driverLastName\",\"addressLine1\":\"123 Main St\",\"city\":\"Atlanta\",\"state\":\"GA\",\"zipCode\":\"30004\",\"dob\":\"1012000\",\"sex\":\"F\",\"eyeColor\":\"BLUE\",\"height\":\"5'7\\\\\",\"weight\":\"135\",\"endorsements\":\"xx\",\"restrictions\":\"xx\"}}"
+    }, {
+      "name" : "400 Bad Request",
+      "originalRequest" : {
+        "method" : "POST",
+        "description" : "Responses:\n- 200: OK\n- 400: Bad Request\n- 401: UnAuthorized\n- 404: Not Found\n- 415: Payload Format is in an Unsupported Format.\n- 422: Unprocessable Entity\n- 429: Exceeded the maximum number of requests within a specified time frame.\n- 500: Internal Server Error\n- 501: Not-implemented - Specified resource is not implemented.\n- 503: Service UnAvailable\n- 504: Gateway Timeout",
+        "header" : [ {
+          "key" : "efx-client-correlationId",
+          "value" : "{{efx-client-correlationId}}",
+          "type" : "text",
+          "disabled" : false,
+          "description" : "In addition to authentication headers, All requests must include the correlationId."
+        }, {
+          "key" : "Content-Type",
+          "value" : "application/json",
+          "type" : "text"
+        } ],
+        "body" : {
+          "mode" : "raw",
+          "raw" : "{\"tenantId\":\"equfiaxTest\",\"applicationId\":\"rome\",\"consumerId\":\"3e14c589921981bcaeb03e29a97a1023\",\"referenceTransactionId\":\"re555-899-aeb0373-54kgfgk\"}",
+          "options" : {
+            "raw" : {
+              "language" : "json"
+            }
+          }
+        },
+        "url" : {
+          "raw" : "{{baseUrl}}/status",
+          "host" : [ "{{baseUrl}}" ],
+          "path" : [ "status" ]
+        }
+      },
+      "status" : "Bad Request",
+      "code" : 400,
+      "_postman_previewlanguage" : "json",
+      "header" : [ {
+        "key" : "Content-Type",
+        "value" : "application/json"
+      } ],
+      "body" : "{\"efxErrorCode\":1.5,\"description\":\"sample\"}"
+    }, {
+      "name" : "401 UnAuthorized",
+      "originalRequest" : {
+        "method" : "POST",
+        "description" : "Responses:\n- 200: OK\n- 400: Bad Request\n- 401: UnAuthorized\n- 404: Not Found\n- 415: Payload Format is in an Unsupported Format.\n- 422: Unprocessable Entity\n- 429: Exceeded the maximum number of requests within a specified time frame.\n- 500: Internal Server Error\n- 501: Not-implemented - Specified resource is not implemented.\n- 503: Service UnAvailable\n- 504: Gateway Timeout",
+        "header" : [ {
+          "key" : "efx-client-correlationId",
+          "value" : "{{efx-client-correlationId}}",
+          "type" : "text",
+          "disabled" : false,
+          "description" : "In addition to authentication headers, All requests must include the correlationId."
+        }, {
+          "key" : "Content-Type",
+          "value" : "application/json",
+          "type" : "text"
+        } ],
+        "body" : {
+          "mode" : "raw",
+          "raw" : "{\"tenantId\":\"equfiaxTest\",\"applicationId\":\"rome\",\"consumerId\":\"3e14c589921981bcaeb03e29a97a1023\",\"referenceTransactionId\":\"re555-899-aeb0373-54kgfgk\"}",
+          "options" : {
+            "raw" : {
+              "language" : "json"
+            }
+          }
+        },
+        "url" : {
+          "raw" : "{{baseUrl}}/status",
+          "host" : [ "{{baseUrl}}" ],
+          "path" : [ "status" ]
+        }
+      },
+      "status" : "UnAuthorized",
+      "code" : 401,
+      "_postman_previewlanguage" : "json",
+      "header" : [ {
+        "key" : "Content-Type",
+        "value" : "application/json"
+      } ],
+      "body" : "{\"efxErrorCode\":1.5,\"description\":\"sample\"}"
+    }, {
+      "name" : "404 Not Found",
+      "originalRequest" : {
+        "method" : "POST",
+        "description" : "Responses:\n- 200: OK\n- 400: Bad Request\n- 401: UnAuthorized\n- 404: Not Found\n- 415: Payload Format is in an Unsupported Format.\n- 422: Unprocessable Entity\n- 429: Exceeded the maximum number of requests within a specified time frame.\n- 500: Internal Server Error\n- 501: Not-implemented - Specified resource is not implemented.\n- 503: Service UnAvailable\n- 504: Gateway Timeout",
+        "header" : [ {
+          "key" : "efx-client-correlationId",
+          "value" : "{{efx-client-correlationId}}",
+          "type" : "text",
+          "disabled" : false,
+          "description" : "In addition to authentication headers, All requests must include the correlationId."
+        }, {
+          "key" : "Content-Type",
+          "value" : "application/json",
+          "type" : "text"
+        } ],
+        "body" : {
+          "mode" : "raw",
+          "raw" : "{\"tenantId\":\"equfiaxTest\",\"applicationId\":\"rome\",\"consumerId\":\"3e14c589921981bcaeb03e29a97a1023\",\"referenceTransactionId\":\"re555-899-aeb0373-54kgfgk\"}",
+          "options" : {
+            "raw" : {
+              "language" : "json"
+            }
+          }
+        },
+        "url" : {
+          "raw" : "{{baseUrl}}/status",
+          "host" : [ "{{baseUrl}}" ],
+          "path" : [ "status" ]
+        }
+      },
+      "status" : "Not Found",
+      "code" : 404,
+      "_postman_previewlanguage" : "json",
+      "header" : [ {
+        "key" : "Content-Type",
+        "value" : "application/json"
+      } ],
+      "body" : "{\"efxErrorCode\":1.5,\"description\":\"sample\"}"
+    }, {
+      "name" : "415 Payload Format is in an Unsupported Format.",
+      "originalRequest" : {
+        "method" : "POST",
+        "description" : "Responses:\n- 200: OK\n- 400: Bad Request\n- 401: UnAuthorized\n- 404: Not Found\n- 415: Payload Format is in an Unsupported Format.\n- 422: Unprocessable Entity\n- 429: Exceeded the maximum number of requests within a specified time frame.\n- 500: Internal Server Error\n- 501: Not-implemented - Specified resource is not implemented.\n- 503: Service UnAvailable\n- 504: Gateway Timeout",
+        "header" : [ {
+          "key" : "efx-client-correlationId",
+          "value" : "{{efx-client-correlationId}}",
+          "type" : "text",
+          "disabled" : false,
+          "description" : "In addition to authentication headers, All requests must include the correlationId."
+        }, {
+          "key" : "Content-Type",
+          "value" : "application/json",
+          "type" : "text"
+        } ],
+        "body" : {
+          "mode" : "raw",
+          "raw" : "{\"tenantId\":\"equfiaxTest\",\"applicationId\":\"rome\",\"consumerId\":\"3e14c589921981bcaeb03e29a97a1023\",\"referenceTransactionId\":\"re555-899-aeb0373-54kgfgk\"}",
+          "options" : {
+            "raw" : {
+              "language" : "json"
+            }
+          }
+        },
+        "url" : {
+          "raw" : "{{baseUrl}}/status",
+          "host" : [ "{{baseUrl}}" ],
+          "path" : [ "status" ]
+        }
+      },
+      "status" : "Payload Format is in an Unsupported Format.",
+      "code" : 415,
+      "_postman_previewlanguage" : "json",
+      "header" : [ {
+        "key" : "Content-Type",
+        "value" : "application/json"
+      } ],
+      "body" : "{\"efxErrorCode\":1.5,\"description\":\"sample\"}"
+    }, {
+      "name" : "422 Unprocessable Entity",
+      "originalRequest" : {
+        "method" : "POST",
+        "description" : "Responses:\n- 200: OK\n- 400: Bad Request\n- 401: UnAuthorized\n- 404: Not Found\n- 415: Payload Format is in an Unsupported Format.\n- 422: Unprocessable Entity\n- 429: Exceeded the maximum number of requests within a specified time frame.\n- 500: Internal Server Error\n- 501: Not-implemented - Specified resource is not implemented.\n- 503: Service UnAvailable\n- 504: Gateway Timeout",
+        "header" : [ {
+          "key" : "efx-client-correlationId",
+          "value" : "{{efx-client-correlationId}}",
+          "type" : "text",
+          "disabled" : false,
+          "description" : "In addition to authentication headers, All requests must include the correlationId."
+        }, {
+          "key" : "Content-Type",
+          "value" : "application/json",
+          "type" : "text"
+        } ],
+        "body" : {
+          "mode" : "raw",
+          "raw" : "{\"tenantId\":\"equfiaxTest\",\"applicationId\":\"rome\",\"consumerId\":\"3e14c589921981bcaeb03e29a97a1023\",\"referenceTransactionId\":\"re555-899-aeb0373-54kgfgk\"}",
+          "options" : {
+            "raw" : {
+              "language" : "json"
+            }
+          }
+        },
+        "url" : {
+          "raw" : "{{baseUrl}}/status",
+          "host" : [ "{{baseUrl}}" ],
+          "path" : [ "status" ]
+        }
+      },
+      "status" : "Unprocessable Entity",
+      "code" : 422,
+      "_postman_previewlanguage" : "json",
+      "header" : [ {
+        "key" : "Content-Type",
+        "value" : "application/json"
+      } ],
+      "body" : "{\"efxErrorCode\":1.5,\"description\":\"sample\"}"
+    }, {
+      "name" : "429 Exceeded the maximum number of requests within a specified time frame.",
+      "originalRequest" : {
+        "method" : "POST",
+        "description" : "Responses:\n- 200: OK\n- 400: Bad Request\n- 401: UnAuthorized\n- 404: Not Found\n- 415: Payload Format is in an Unsupported Format.\n- 422: Unprocessable Entity\n- 429: Exceeded the maximum number of requests within a specified time frame.\n- 500: Internal Server Error\n- 501: Not-implemented - Specified resource is not implemented.\n- 503: Service UnAvailable\n- 504: Gateway Timeout",
+        "header" : [ {
+          "key" : "efx-client-correlationId",
+          "value" : "{{efx-client-correlationId}}",
+          "type" : "text",
+          "disabled" : false,
+          "description" : "In addition to authentication headers, All requests must include the correlationId."
+        }, {
+          "key" : "Content-Type",
+          "value" : "application/json",
+          "type" : "text"
+        } ],
+        "body" : {
+          "mode" : "raw",
+          "raw" : "{\"tenantId\":\"equfiaxTest\",\"applicationId\":\"rome\",\"consumerId\":\"3e14c589921981bcaeb03e29a97a1023\",\"referenceTransactionId\":\"re555-899-aeb0373-54kgfgk\"}",
+          "options" : {
+            "raw" : {
+              "language" : "json"
+            }
+          }
+        },
+        "url" : {
+          "raw" : "{{baseUrl}}/status",
+          "host" : [ "{{baseUrl}}" ],
+          "path" : [ "status" ]
+        }
+      },
+      "status" : "Exceeded the maximum number of requests within a specified time frame.",
+      "code" : 429,
+      "_postman_previewlanguage" : "json",
+      "header" : [ {
+        "key" : "Content-Type",
+        "value" : "application/json"
+      } ],
+      "body" : "{\"efxErrorCode\":1.5,\"description\":\"sample\"}"
+    }, {
+      "name" : "500 Internal Server Error",
+      "originalRequest" : {
+        "method" : "POST",
+        "description" : "Responses:\n- 200: OK\n- 400: Bad Request\n- 401: UnAuthorized\n- 404: Not Found\n- 415: Payload Format is in an Unsupported Format.\n- 422: Unprocessable Entity\n- 429: Exceeded the maximum number of requests within a specified time frame.\n- 500: Internal Server Error\n- 501: Not-implemented - Specified resource is not implemented.\n- 503: Service UnAvailable\n- 504: Gateway Timeout",
+        "header" : [ {
+          "key" : "efx-client-correlationId",
+          "value" : "{{efx-client-correlationId}}",
+          "type" : "text",
+          "disabled" : false,
+          "description" : "In addition to authentication headers, All requests must include the correlationId."
+        }, {
+          "key" : "Content-Type",
+          "value" : "application/json",
+          "type" : "text"
+        } ],
+        "body" : {
+          "mode" : "raw",
+          "raw" : "{\"tenantId\":\"equfiaxTest\",\"applicationId\":\"rome\",\"consumerId\":\"3e14c589921981bcaeb03e29a97a1023\",\"referenceTransactionId\":\"re555-899-aeb0373-54kgfgk\"}",
+          "options" : {
+            "raw" : {
+              "language" : "json"
+            }
+          }
+        },
+        "url" : {
+          "raw" : "{{baseUrl}}/status",
+          "host" : [ "{{baseUrl}}" ],
+          "path" : [ "status" ]
+        }
+      },
+      "status" : "Internal Server Error",
+      "code" : 500,
+      "_postman_previewlanguage" : "json",
+      "header" : [ {
+        "key" : "Content-Type",
+        "value" : "application/json"
+      } ],
+      "body" : "{\"efxErrorCode\":500,\"description\":\"Please refer to additionalErrorDetails\",\"additionalErrorDetails\":{\"erroCode\":\"CONSUMER NOT FOUND\",\"developerMessage\":\"Consumer results not available yet\",\"detailedMessage\":\"Consumer Id Not Found\"}}"
+    }, {
+      "name" : "501 Not-implemented - Specified resource is not implemented.",
+      "originalRequest" : {
+        "method" : "POST",
+        "description" : "Responses:\n- 200: OK\n- 400: Bad Request\n- 401: UnAuthorized\n- 404: Not Found\n- 415: Payload Format is in an Unsupported Format.\n- 422: Unprocessable Entity\n- 429: Exceeded the maximum number of requests within a specified time frame.\n- 500: Internal Server Error\n- 501: Not-implemented - Specified resource is not implemented.\n- 503: Service UnAvailable\n- 504: Gateway Timeout",
+        "header" : [ {
+          "key" : "efx-client-correlationId",
+          "value" : "{{efx-client-correlationId}}",
+          "type" : "text",
+          "disabled" : false,
+          "description" : "In addition to authentication headers, All requests must include the correlationId."
+        }, {
+          "key" : "Content-Type",
+          "value" : "application/json",
+          "type" : "text"
+        } ],
+        "body" : {
+          "mode" : "raw",
+          "raw" : "{\"tenantId\":\"equfiaxTest\",\"applicationId\":\"rome\",\"consumerId\":\"3e14c589921981bcaeb03e29a97a1023\",\"referenceTransactionId\":\"re555-899-aeb0373-54kgfgk\"}",
+          "options" : {
+            "raw" : {
+              "language" : "json"
+            }
+          }
+        },
+        "url" : {
+          "raw" : "{{baseUrl}}/status",
+          "host" : [ "{{baseUrl}}" ],
+          "path" : [ "status" ]
+        }
+      },
+      "status" : "Not-implemented - Specified resource is not implemented.",
+      "code" : 501,
+      "_postman_previewlanguage" : "json",
+      "header" : [ {
+        "key" : "Content-Type",
+        "value" : "application/json"
+      } ],
+      "body" : "{\"efxErrorCode\":1.5,\"description\":\"sample\"}"
+    }, {
+      "name" : "503 Service UnAvailable",
+      "originalRequest" : {
+        "method" : "POST",
+        "description" : "Responses:\n- 200: OK\n- 400: Bad Request\n- 401: UnAuthorized\n- 404: Not Found\n- 415: Payload Format is in an Unsupported Format.\n- 422: Unprocessable Entity\n- 429: Exceeded the maximum number of requests within a specified time frame.\n- 500: Internal Server Error\n- 501: Not-implemented - Specified resource is not implemented.\n- 503: Service UnAvailable\n- 504: Gateway Timeout",
+        "header" : [ {
+          "key" : "efx-client-correlationId",
+          "value" : "{{efx-client-correlationId}}",
+          "type" : "text",
+          "disabled" : false,
+          "description" : "In addition to authentication headers, All requests must include the correlationId."
+        }, {
+          "key" : "Content-Type",
+          "value" : "application/json",
+          "type" : "text"
+        } ],
+        "body" : {
+          "mode" : "raw",
+          "raw" : "{\"tenantId\":\"equfiaxTest\",\"applicationId\":\"rome\",\"consumerId\":\"3e14c589921981bcaeb03e29a97a1023\",\"referenceTransactionId\":\"re555-899-aeb0373-54kgfgk\"}",
+          "options" : {
+            "raw" : {
+              "language" : "json"
+            }
+          }
+        },
+        "url" : {
+          "raw" : "{{baseUrl}}/status",
+          "host" : [ "{{baseUrl}}" ],
+          "path" : [ "status" ]
+        }
+      },
+      "status" : "Service UnAvailable",
+      "code" : 503,
+      "_postman_previewlanguage" : "json",
+      "header" : [ {
+        "key" : "Content-Type",
+        "value" : "application/json"
+      } ],
+      "body" : "{\"efxErrorCode\":1.5,\"description\":\"sample\"}"
+    }, {
+      "name" : "504 Gateway Timeout",
+      "originalRequest" : {
+        "method" : "POST",
+        "description" : "Responses:\n- 200: OK\n- 400: Bad Request\n- 401: UnAuthorized\n- 404: Not Found\n- 415: Payload Format is in an Unsupported Format.\n- 422: Unprocessable Entity\n- 429: Exceeded the maximum number of requests within a specified time frame.\n- 500: Internal Server Error\n- 501: Not-implemented - Specified resource is not implemented.\n- 503: Service UnAvailable\n- 504: Gateway Timeout",
+        "header" : [ {
+          "key" : "efx-client-correlationId",
+          "value" : "{{efx-client-correlationId}}",
+          "type" : "text",
+          "disabled" : false,
+          "description" : "In addition to authentication headers, All requests must include the correlationId."
+        }, {
+          "key" : "Content-Type",
+          "value" : "application/json",
+          "type" : "text"
+        } ],
+        "body" : {
+          "mode" : "raw",
+          "raw" : "{\"tenantId\":\"equfiaxTest\",\"applicationId\":\"rome\",\"consumerId\":\"3e14c589921981bcaeb03e29a97a1023\",\"referenceTransactionId\":\"re555-899-aeb0373-54kgfgk\"}",
+          "options" : {
+            "raw" : {
+              "language" : "json"
+            }
+          }
+        },
+        "url" : {
+          "raw" : "{{baseUrl}}/status",
+          "host" : [ "{{baseUrl}}" ],
+          "path" : [ "status" ]
+        }
+      },
+      "status" : "Gateway Timeout",
+      "code" : 504,
+      "_postman_previewlanguage" : "json",
+      "header" : [ {
+        "key" : "Content-Type",
+        "value" : "application/json"
+      } ],
+      "body" : "{\"efxErrorCode\":1.5,\"description\":\"sample\"}"
+    } ]
+  }, {
+    "name" : "Document-verification-Images",
+    "request" : {
+      "method" : "POST",
+      "description" : "Responses:\n- 200: OK\n- 400: Bad Request\n- 401: UnAuthorized\n- 404: Not Found\n- 415: Payload Format is in an Unsupported Format.\n- 422: Unprocessable Entity\n- 429: Exceeded the maximum number of requests within a specified time frame.\n- 500: Internal Server Error\n- 501: Not-implemented - Specified resource is not implemented.\n- 503: Service UnAvailable\n- 504: Gateway Timeout",
+      "header" : [ {
+        "key" : "efx-client-correlationId",
+        "value" : "{{efx-client-correlationId}}",
+        "type" : "text",
+        "disabled" : false,
+        "description" : "In addition to authentication headers, All requests must include the correlationId."
+      }, {
+        "key" : "Content-Type",
+        "value" : "application/json",
+        "type" : "text"
+      } ],
+      "body" : {
+        "mode" : "raw",
+        "raw" : "{\"tenantId\":\"equfiaxTest\",\"applicationId\":\"rome\",\"consumerId\":\"3e14c589921981bcaeb03e29a97a1023\",\"referenceTransactionId\":\"re555-899-aeb0373-54kgfgk\",\"imageType\":\"front\",\"imageOrder\":\"1\",\"imageID\":\"33c8351f-59ea-45f2-88ed-471cf665a70c\"}",
+        "options" : {
+          "raw" : {
+            "language" : "json"
+          }
+        }
+      },
+      "url" : {
+        "raw" : "{{baseUrl}}/image-requests",
+        "host" : [ "{{baseUrl}}" ],
+        "path" : [ "image-requests" ]
+      }
+    },
+    "response" : [ {
+      "name" : "200 OK",
+      "originalRequest" : {
+        "method" : "POST",
+        "description" : "Responses:\n- 200: OK\n- 400: Bad Request\n- 401: UnAuthorized\n- 404: Not Found\n- 415: Payload Format is in an Unsupported Format.\n- 422: Unprocessable Entity\n- 429: Exceeded the maximum number of requests within a specified time frame.\n- 500: Internal Server Error\n- 501: Not-implemented - Specified resource is not implemented.\n- 503: Service UnAvailable\n- 504: Gateway Timeout",
+        "header" : [ {
+          "key" : "efx-client-correlationId",
+          "value" : "{{efx-client-correlationId}}",
+          "type" : "text",
+          "disabled" : false,
+          "description" : "In addition to authentication headers, All requests must include the correlationId."
+        }, {
+          "key" : "Content-Type",
+          "value" : "application/json",
+          "type" : "text"
+        } ],
+        "body" : {
+          "mode" : "raw",
+          "raw" : "{\"tenantId\":\"equfiaxTest\",\"applicationId\":\"rome\",\"consumerId\":\"3e14c589921981bcaeb03e29a97a1023\",\"referenceTransactionId\":\"re555-899-aeb0373-54kgfgk\",\"imageType\":\"front\",\"imageOrder\":\"1\",\"imageID\":\"33c8351f-59ea-45f2-88ed-471cf665a70c\"}",
+          "options" : {
+            "raw" : {
+              "language" : "json"
+            }
+          }
+        },
+        "url" : {
+          "raw" : "{{baseUrl}}/image-requests",
+          "host" : [ "{{baseUrl}}" ],
+          "path" : [ "image-requests" ]
+        }
+      },
+      "status" : "OK",
+      "code" : 200,
+      "_postman_previewlanguage" : "json",
+      "header" : [ {
+        "key" : "Content-Type",
+        "value" : "application/json"
+      } ],
+      "body" : "[{\"imageId\":\"33c8351f-59ea-45f2-88ed-471cf665a70c\",\"userNote\":\"Utility bill\"}]"
+    }, {
+      "name" : "400 Bad Request",
+      "originalRequest" : {
+        "method" : "POST",
+        "description" : "Responses:\n- 200: OK\n- 400: Bad Request\n- 401: UnAuthorized\n- 404: Not Found\n- 415: Payload Format is in an Unsupported Format.\n- 422: Unprocessable Entity\n- 429: Exceeded the maximum number of requests within a specified time frame.\n- 500: Internal Server Error\n- 501: Not-implemented - Specified resource is not implemented.\n- 503: Service UnAvailable\n- 504: Gateway Timeout",
+        "header" : [ {
+          "key" : "efx-client-correlationId",
+          "value" : "{{efx-client-correlationId}}",
+          "type" : "text",
+          "disabled" : false,
+          "description" : "In addition to authentication headers, All requests must include the correlationId."
+        }, {
+          "key" : "Content-Type",
+          "value" : "application/json",
+          "type" : "text"
+        } ],
+        "body" : {
+          "mode" : "raw",
+          "raw" : "{\"tenantId\":\"equfiaxTest\",\"applicationId\":\"rome\",\"consumerId\":\"3e14c589921981bcaeb03e29a97a1023\",\"referenceTransactionId\":\"re555-899-aeb0373-54kgfgk\",\"imageType\":\"front\",\"imageOrder\":\"1\",\"imageID\":\"33c8351f-59ea-45f2-88ed-471cf665a70c\"}",
+          "options" : {
+            "raw" : {
+              "language" : "json"
+            }
+          }
+        },
+        "url" : {
+          "raw" : "{{baseUrl}}/image-requests",
+          "host" : [ "{{baseUrl}}" ],
+          "path" : [ "image-requests" ]
+        }
+      },
+      "status" : "Bad Request",
+      "code" : 400,
+      "_postman_previewlanguage" : "json",
+      "header" : [ {
+        "key" : "Content-Type",
+        "value" : "application/json"
+      } ],
+      "body" : "{\"efxErrorCode\":1.5,\"description\":\"sample\"}"
+    }, {
+      "name" : "401 UnAuthorized",
+      "originalRequest" : {
+        "method" : "POST",
+        "description" : "Responses:\n- 200: OK\n- 400: Bad Request\n- 401: UnAuthorized\n- 404: Not Found\n- 415: Payload Format is in an Unsupported Format.\n- 422: Unprocessable Entity\n- 429: Exceeded the maximum number of requests within a specified time frame.\n- 500: Internal Server Error\n- 501: Not-implemented - Specified resource is not implemented.\n- 503: Service UnAvailable\n- 504: Gateway Timeout",
+        "header" : [ {
+          "key" : "efx-client-correlationId",
+          "value" : "{{efx-client-correlationId}}",
+          "type" : "text",
+          "disabled" : false,
+          "description" : "In addition to authentication headers, All requests must include the correlationId."
+        }, {
+          "key" : "Content-Type",
+          "value" : "application/json",
+          "type" : "text"
+        } ],
+        "body" : {
+          "mode" : "raw",
+          "raw" : "{\"tenantId\":\"equfiaxTest\",\"applicationId\":\"rome\",\"consumerId\":\"3e14c589921981bcaeb03e29a97a1023\",\"referenceTransactionId\":\"re555-899-aeb0373-54kgfgk\",\"imageType\":\"front\",\"imageOrder\":\"1\",\"imageID\":\"33c8351f-59ea-45f2-88ed-471cf665a70c\"}",
+          "options" : {
+            "raw" : {
+              "language" : "json"
+            }
+          }
+        },
+        "url" : {
+          "raw" : "{{baseUrl}}/image-requests",
+          "host" : [ "{{baseUrl}}" ],
+          "path" : [ "image-requests" ]
+        }
+      },
+      "status" : "UnAuthorized",
+      "code" : 401,
+      "_postman_previewlanguage" : "json",
+      "header" : [ {
+        "key" : "Content-Type",
+        "value" : "application/json"
+      } ],
+      "body" : "{\"efxErrorCode\":1.5,\"description\":\"sample\"}"
+    }, {
+      "name" : "404 Not Found",
+      "originalRequest" : {
+        "method" : "POST",
+        "description" : "Responses:\n- 200: OK\n- 400: Bad Request\n- 401: UnAuthorized\n- 404: Not Found\n- 415: Payload Format is in an Unsupported Format.\n- 422: Unprocessable Entity\n- 429: Exceeded the maximum number of requests within a specified time frame.\n- 500: Internal Server Error\n- 501: Not-implemented - Specified resource is not implemented.\n- 503: Service UnAvailable\n- 504: Gateway Timeout",
+        "header" : [ {
+          "key" : "efx-client-correlationId",
+          "value" : "{{efx-client-correlationId}}",
+          "type" : "text",
+          "disabled" : false,
+          "description" : "In addition to authentication headers, All requests must include the correlationId."
+        }, {
+          "key" : "Content-Type",
+          "value" : "application/json",
+          "type" : "text"
+        } ],
+        "body" : {
+          "mode" : "raw",
+          "raw" : "{\"tenantId\":\"equfiaxTest\",\"applicationId\":\"rome\",\"consumerId\":\"3e14c589921981bcaeb03e29a97a1023\",\"referenceTransactionId\":\"re555-899-aeb0373-54kgfgk\",\"imageType\":\"front\",\"imageOrder\":\"1\",\"imageID\":\"33c8351f-59ea-45f2-88ed-471cf665a70c\"}",
+          "options" : {
+            "raw" : {
+              "language" : "json"
+            }
+          }
+        },
+        "url" : {
+          "raw" : "{{baseUrl}}/image-requests",
+          "host" : [ "{{baseUrl}}" ],
+          "path" : [ "image-requests" ]
+        }
+      },
+      "status" : "Not Found",
+      "code" : 404,
+      "_postman_previewlanguage" : "json",
+      "header" : [ {
+        "key" : "Content-Type",
+        "value" : "application/json"
+      } ],
+      "body" : "{\"efxErrorCode\":1.5,\"description\":\"sample\"}"
+    }, {
+      "name" : "415 Payload Format is in an Unsupported Format.",
+      "originalRequest" : {
+        "method" : "POST",
+        "description" : "Responses:\n- 200: OK\n- 400: Bad Request\n- 401: UnAuthorized\n- 404: Not Found\n- 415: Payload Format is in an Unsupported Format.\n- 422: Unprocessable Entity\n- 429: Exceeded the maximum number of requests within a specified time frame.\n- 500: Internal Server Error\n- 501: Not-implemented - Specified resource is not implemented.\n- 503: Service UnAvailable\n- 504: Gateway Timeout",
+        "header" : [ {
+          "key" : "efx-client-correlationId",
+          "value" : "{{efx-client-correlationId}}",
+          "type" : "text",
+          "disabled" : false,
+          "description" : "In addition to authentication headers, All requests must include the correlationId."
+        }, {
+          "key" : "Content-Type",
+          "value" : "application/json",
+          "type" : "text"
+        } ],
+        "body" : {
+          "mode" : "raw",
+          "raw" : "{\"tenantId\":\"equfiaxTest\",\"applicationId\":\"rome\",\"consumerId\":\"3e14c589921981bcaeb03e29a97a1023\",\"referenceTransactionId\":\"re555-899-aeb0373-54kgfgk\",\"imageType\":\"front\",\"imageOrder\":\"1\",\"imageID\":\"33c8351f-59ea-45f2-88ed-471cf665a70c\"}",
+          "options" : {
+            "raw" : {
+              "language" : "json"
+            }
+          }
+        },
+        "url" : {
+          "raw" : "{{baseUrl}}/image-requests",
+          "host" : [ "{{baseUrl}}" ],
+          "path" : [ "image-requests" ]
+        }
+      },
+      "status" : "Payload Format is in an Unsupported Format.",
+      "code" : 415,
+      "_postman_previewlanguage" : "json",
+      "header" : [ {
+        "key" : "Content-Type",
+        "value" : "application/json"
+      } ],
+      "body" : "{\"efxErrorCode\":1.5,\"description\":\"sample\"}"
+    }, {
+      "name" : "422 Unprocessable Entity",
+      "originalRequest" : {
+        "method" : "POST",
+        "description" : "Responses:\n- 200: OK\n- 400: Bad Request\n- 401: UnAuthorized\n- 404: Not Found\n- 415: Payload Format is in an Unsupported Format.\n- 422: Unprocessable Entity\n- 429: Exceeded the maximum number of requests within a specified time frame.\n- 500: Internal Server Error\n- 501: Not-implemented - Specified resource is not implemented.\n- 503: Service UnAvailable\n- 504: Gateway Timeout",
+        "header" : [ {
+          "key" : "efx-client-correlationId",
+          "value" : "{{efx-client-correlationId}}",
+          "type" : "text",
+          "disabled" : false,
+          "description" : "In addition to authentication headers, All requests must include the correlationId."
+        }, {
+          "key" : "Content-Type",
+          "value" : "application/json",
+          "type" : "text"
+        } ],
+        "body" : {
+          "mode" : "raw",
+          "raw" : "{\"tenantId\":\"equfiaxTest\",\"applicationId\":\"rome\",\"consumerId\":\"3e14c589921981bcaeb03e29a97a1023\",\"referenceTransactionId\":\"re555-899-aeb0373-54kgfgk\",\"imageType\":\"front\",\"imageOrder\":\"1\",\"imageID\":\"33c8351f-59ea-45f2-88ed-471cf665a70c\"}",
+          "options" : {
+            "raw" : {
+              "language" : "json"
+            }
+          }
+        },
+        "url" : {
+          "raw" : "{{baseUrl}}/image-requests",
+          "host" : [ "{{baseUrl}}" ],
+          "path" : [ "image-requests" ]
+        }
+      },
+      "status" : "Unprocessable Entity",
+      "code" : 422,
+      "_postman_previewlanguage" : "json",
+      "header" : [ {
+        "key" : "Content-Type",
+        "value" : "application/json"
+      } ],
+      "body" : "{\"efxErrorCode\":1.5,\"description\":\"sample\"}"
+    }, {
+      "name" : "429 Exceeded the maximum number of requests within a specified time frame.",
+      "originalRequest" : {
+        "method" : "POST",
+        "description" : "Responses:\n- 200: OK\n- 400: Bad Request\n- 401: UnAuthorized\n- 404: Not Found\n- 415: Payload Format is in an Unsupported Format.\n- 422: Unprocessable Entity\n- 429: Exceeded the maximum number of requests within a specified time frame.\n- 500: Internal Server Error\n- 501: Not-implemented - Specified resource is not implemented.\n- 503: Service UnAvailable\n- 504: Gateway Timeout",
+        "header" : [ {
+          "key" : "efx-client-correlationId",
+          "value" : "{{efx-client-correlationId}}",
+          "type" : "text",
+          "disabled" : false,
+          "description" : "In addition to authentication headers, All requests must include the correlationId."
+        }, {
+          "key" : "Content-Type",
+          "value" : "application/json",
+          "type" : "text"
+        } ],
+        "body" : {
+          "mode" : "raw",
+          "raw" : "{\"tenantId\":\"equfiaxTest\",\"applicationId\":\"rome\",\"consumerId\":\"3e14c589921981bcaeb03e29a97a1023\",\"referenceTransactionId\":\"re555-899-aeb0373-54kgfgk\",\"imageType\":\"front\",\"imageOrder\":\"1\",\"imageID\":\"33c8351f-59ea-45f2-88ed-471cf665a70c\"}",
+          "options" : {
+            "raw" : {
+              "language" : "json"
+            }
+          }
+        },
+        "url" : {
+          "raw" : "{{baseUrl}}/image-requests",
+          "host" : [ "{{baseUrl}}" ],
+          "path" : [ "image-requests" ]
+        }
+      },
+      "status" : "Exceeded the maximum number of requests within a specified time frame.",
+      "code" : 429,
+      "_postman_previewlanguage" : "json",
+      "header" : [ {
+        "key" : "Content-Type",
+        "value" : "application/json"
+      } ],
+      "body" : "{\"efxErrorCode\":1.5,\"description\":\"sample\"}"
+    }, {
+      "name" : "500 Internal Server Error",
+      "originalRequest" : {
+        "method" : "POST",
+        "description" : "Responses:\n- 200: OK\n- 400: Bad Request\n- 401: UnAuthorized\n- 404: Not Found\n- 415: Payload Format is in an Unsupported Format.\n- 422: Unprocessable Entity\n- 429: Exceeded the maximum number of requests within a specified time frame.\n- 500: Internal Server Error\n- 501: Not-implemented - Specified resource is not implemented.\n- 503: Service UnAvailable\n- 504: Gateway Timeout",
+        "header" : [ {
+          "key" : "efx-client-correlationId",
+          "value" : "{{efx-client-correlationId}}",
+          "type" : "text",
+          "disabled" : false,
+          "description" : "In addition to authentication headers, All requests must include the correlationId."
+        }, {
+          "key" : "Content-Type",
+          "value" : "application/json",
+          "type" : "text"
+        } ],
+        "body" : {
+          "mode" : "raw",
+          "raw" : "{\"tenantId\":\"equfiaxTest\",\"applicationId\":\"rome\",\"consumerId\":\"3e14c589921981bcaeb03e29a97a1023\",\"referenceTransactionId\":\"re555-899-aeb0373-54kgfgk\",\"imageType\":\"front\",\"imageOrder\":\"1\",\"imageID\":\"33c8351f-59ea-45f2-88ed-471cf665a70c\"}",
+          "options" : {
+            "raw" : {
+              "language" : "json"
+            }
+          }
+        },
+        "url" : {
+          "raw" : "{{baseUrl}}/image-requests",
+          "host" : [ "{{baseUrl}}" ],
+          "path" : [ "image-requests" ]
+        }
+      },
+      "status" : "Internal Server Error",
+      "code" : 500,
+      "_postman_previewlanguage" : "json",
+      "header" : [ {
+        "key" : "Content-Type",
+        "value" : "application/json"
+      } ],
+      "body" : "{\"efxErrorCode\":500,\"description\":\"Please refer to additionalErrorDetails\",\"additionalErrorDetails\":{\"erroCode\":\"CONSUMER NOT FOUND\",\"developerMessage\":\"Consumer results not available yet\",\"detailedMessage\":\"Consumer Id Not Found\"}}"
+    }, {
+      "name" : "501 Not-implemented - Specified resource is not implemented.",
+      "originalRequest" : {
+        "method" : "POST",
+        "description" : "Responses:\n- 200: OK\n- 400: Bad Request\n- 401: UnAuthorized\n- 404: Not Found\n- 415: Payload Format is in an Unsupported Format.\n- 422: Unprocessable Entity\n- 429: Exceeded the maximum number of requests within a specified time frame.\n- 500: Internal Server Error\n- 501: Not-implemented - Specified resource is not implemented.\n- 503: Service UnAvailable\n- 504: Gateway Timeout",
+        "header" : [ {
+          "key" : "efx-client-correlationId",
+          "value" : "{{efx-client-correlationId}}",
+          "type" : "text",
+          "disabled" : false,
+          "description" : "In addition to authentication headers, All requests must include the correlationId."
+        }, {
+          "key" : "Content-Type",
+          "value" : "application/json",
+          "type" : "text"
+        } ],
+        "body" : {
+          "mode" : "raw",
+          "raw" : "{\"tenantId\":\"equfiaxTest\",\"applicationId\":\"rome\",\"consumerId\":\"3e14c589921981bcaeb03e29a97a1023\",\"referenceTransactionId\":\"re555-899-aeb0373-54kgfgk\",\"imageType\":\"front\",\"imageOrder\":\"1\",\"imageID\":\"33c8351f-59ea-45f2-88ed-471cf665a70c\"}",
+          "options" : {
+            "raw" : {
+              "language" : "json"
+            }
+          }
+        },
+        "url" : {
+          "raw" : "{{baseUrl}}/image-requests",
+          "host" : [ "{{baseUrl}}" ],
+          "path" : [ "image-requests" ]
+        }
+      },
+      "status" : "Not-implemented - Specified resource is not implemented.",
+      "code" : 501,
+      "_postman_previewlanguage" : "json",
+      "header" : [ {
+        "key" : "Content-Type",
+        "value" : "application/json"
+      } ],
+      "body" : "{\"efxErrorCode\":1.5,\"description\":\"sample\"}"
+    }, {
+      "name" : "503 Service UnAvailable",
+      "originalRequest" : {
+        "method" : "POST",
+        "description" : "Responses:\n- 200: OK\n- 400: Bad Request\n- 401: UnAuthorized\n- 404: Not Found\n- 415: Payload Format is in an Unsupported Format.\n- 422: Unprocessable Entity\n- 429: Exceeded the maximum number of requests within a specified time frame.\n- 500: Internal Server Error\n- 501: Not-implemented - Specified resource is not implemented.\n- 503: Service UnAvailable\n- 504: Gateway Timeout",
+        "header" : [ {
+          "key" : "efx-client-correlationId",
+          "value" : "{{efx-client-correlationId}}",
+          "type" : "text",
+          "disabled" : false,
+          "description" : "In addition to authentication headers, All requests must include the correlationId."
+        }, {
+          "key" : "Content-Type",
+          "value" : "application/json",
+          "type" : "text"
+        } ],
+        "body" : {
+          "mode" : "raw",
+          "raw" : "{\"tenantId\":\"equfiaxTest\",\"applicationId\":\"rome\",\"consumerId\":\"3e14c589921981bcaeb03e29a97a1023\",\"referenceTransactionId\":\"re555-899-aeb0373-54kgfgk\",\"imageType\":\"front\",\"imageOrder\":\"1\",\"imageID\":\"33c8351f-59ea-45f2-88ed-471cf665a70c\"}",
+          "options" : {
+            "raw" : {
+              "language" : "json"
+            }
+          }
+        },
+        "url" : {
+          "raw" : "{{baseUrl}}/image-requests",
+          "host" : [ "{{baseUrl}}" ],
+          "path" : [ "image-requests" ]
+        }
+      },
+      "status" : "Service UnAvailable",
+      "code" : 503,
+      "_postman_previewlanguage" : "json",
+      "header" : [ {
+        "key" : "Content-Type",
+        "value" : "application/json"
+      } ],
+      "body" : "{\"efxErrorCode\":1.5,\"description\":\"sample\"}"
+    }, {
+      "name" : "504 Gateway Timeout",
+      "originalRequest" : {
+        "method" : "POST",
+        "description" : "Responses:\n- 200: OK\n- 400: Bad Request\n- 401: UnAuthorized\n- 404: Not Found\n- 415: Payload Format is in an Unsupported Format.\n- 422: Unprocessable Entity\n- 429: Exceeded the maximum number of requests within a specified time frame.\n- 500: Internal Server Error\n- 501: Not-implemented - Specified resource is not implemented.\n- 503: Service UnAvailable\n- 504: Gateway Timeout",
+        "header" : [ {
+          "key" : "efx-client-correlationId",
+          "value" : "{{efx-client-correlationId}}",
+          "type" : "text",
+          "disabled" : false,
+          "description" : "In addition to authentication headers, All requests must include the correlationId."
+        }, {
+          "key" : "Content-Type",
+          "value" : "application/json",
+          "type" : "text"
+        } ],
+        "body" : {
+          "mode" : "raw",
+          "raw" : "{\"tenantId\":\"equfiaxTest\",\"applicationId\":\"rome\",\"consumerId\":\"3e14c589921981bcaeb03e29a97a1023\",\"referenceTransactionId\":\"re555-899-aeb0373-54kgfgk\",\"imageType\":\"front\",\"imageOrder\":\"1\",\"imageID\":\"33c8351f-59ea-45f2-88ed-471cf665a70c\"}",
+          "options" : {
+            "raw" : {
+              "language" : "json"
+            }
+          }
+        },
+        "url" : {
+          "raw" : "{{baseUrl}}/image-requests",
+          "host" : [ "{{baseUrl}}" ],
+          "path" : [ "image-requests" ]
+        }
+      },
+      "status" : "Gateway Timeout",
+      "code" : 504,
+      "_postman_previewlanguage" : "json",
+      "header" : [ {
+        "key" : "Content-Type",
+        "value" : "application/json"
+      } ],
+      "body" : "{\"efxErrorCode\":1.5,\"description\":\"sample\"}"
+    } ]
+  }, {
+    "name" : "Document-verification-initiate-token",
+    "request" : {
+      "method" : "POST",
+      "description" : "Responses:\n- 200: OK\n- 400: Bad Request\n- 401: UnAuthorized\n- 404: Not Found\n- 415: Payload Format is in an Unsupported Format.\n- 422: Unprocessable Entity\n- 429: Exceeded the maximum number of requests within a specified time frame.\n- 500: Internal Server Error\n- 501: Not-implemented - Specified resource is not implemented.\n- 503: Service UnAvailable\n- 504: Gateway Timeout",
+      "header" : [ {
+        "key" : "efx-client-correlationId",
+        "value" : "{{efx-client-correlationId}}",
+        "type" : "text",
+        "disabled" : false,
+        "description" : "In addition to authentication headers, All requests must include the correlationId."
+      }, {
+        "key" : "Content-Type",
+        "value" : "application/json",
+        "type" : "text"
+      } ],
+      "body" : {
+        "mode" : "raw",
+        "raw" : "{\"tenantId\":\"equfiaxTest\",\"applicationId\":\"rome\",\"consumerId\":\"3e14c589921981bcaeb03e29a97a1023\",\"referenceTransactionId\":\"re555-899-aeb0373-54kgfgk\"}",
+        "options" : {
+          "raw" : {
+            "language" : "json"
+          }
+        }
+      },
+      "url" : {
+        "raw" : "{{baseUrl}}/initiate-token",
+        "host" : [ "{{baseUrl}}" ],
+        "path" : [ "initiate-token" ]
+      }
+    },
+    "response" : [ {
+      "name" : "200 OK",
+      "originalRequest" : {
+        "method" : "POST",
+        "description" : "Responses:\n- 200: OK\n- 400: Bad Request\n- 401: UnAuthorized\n- 404: Not Found\n- 415: Payload Format is in an Unsupported Format.\n- 422: Unprocessable Entity\n- 429: Exceeded the maximum number of requests within a specified time frame.\n- 500: Internal Server Error\n- 501: Not-implemented - Specified resource is not implemented.\n- 503: Service UnAvailable\n- 504: Gateway Timeout",
+        "header" : [ {
+          "key" : "efx-client-correlationId",
+          "value" : "{{efx-client-correlationId}}",
+          "type" : "text",
+          "disabled" : false,
+          "description" : "In addition to authentication headers, All requests must include the correlationId."
+        }, {
+          "key" : "Content-Type",
+          "value" : "application/json",
+          "type" : "text"
+        } ],
+        "body" : {
+          "mode" : "raw",
+          "raw" : "{\"tenantId\":\"equfiaxTest\",\"applicationId\":\"rome\",\"consumerId\":\"3e14c589921981bcaeb03e29a97a1023\",\"referenceTransactionId\":\"re555-899-aeb0373-54kgfgk\"}",
+          "options" : {
+            "raw" : {
+              "language" : "json"
+            }
+          }
+        },
+        "url" : {
+          "raw" : "{{baseUrl}}/initiate-token",
+          "host" : [ "{{baseUrl}}" ],
+          "path" : [ "initiate-token" ]
+        }
+      },
+      "status" : "OK",
+      "code" : 200,
+      "_postman_previewlanguage" : "json",
+      "header" : [ {
+        "key" : "Content-Type",
+        "value" : "application/json"
+      } ],
+      "body" : "{\"consumerId\":\"3e14c589921981bcaeb03e29a97a1023\",\"referenceTransactionId\":\"fdkjs543-asdf23wdfs-asdf23\",\"result\":{\"token\":\"a3649f1b-178a-4f5b-92e4-b0c1f14ef72f\"}}"
+    }, {
+      "name" : "400 Bad Request",
+      "originalRequest" : {
+        "method" : "POST",
+        "description" : "Responses:\n- 200: OK\n- 400: Bad Request\n- 401: UnAuthorized\n- 404: Not Found\n- 415: Payload Format is in an Unsupported Format.\n- 422: Unprocessable Entity\n- 429: Exceeded the maximum number of requests within a specified time frame.\n- 500: Internal Server Error\n- 501: Not-implemented - Specified resource is not implemented.\n- 503: Service UnAvailable\n- 504: Gateway Timeout",
+        "header" : [ {
+          "key" : "efx-client-correlationId",
+          "value" : "{{efx-client-correlationId}}",
+          "type" : "text",
+          "disabled" : false,
+          "description" : "In addition to authentication headers, All requests must include the correlationId."
+        }, {
+          "key" : "Content-Type",
+          "value" : "application/json",
+          "type" : "text"
+        } ],
+        "body" : {
+          "mode" : "raw",
+          "raw" : "{\"tenantId\":\"equfiaxTest\",\"applicationId\":\"rome\",\"consumerId\":\"3e14c589921981bcaeb03e29a97a1023\",\"referenceTransactionId\":\"re555-899-aeb0373-54kgfgk\"}",
+          "options" : {
+            "raw" : {
+              "language" : "json"
+            }
+          }
+        },
+        "url" : {
+          "raw" : "{{baseUrl}}/initiate-token",
+          "host" : [ "{{baseUrl}}" ],
+          "path" : [ "initiate-token" ]
+        }
+      },
+      "status" : "Bad Request",
+      "code" : 400,
+      "_postman_previewlanguage" : "json",
+      "header" : [ {
+        "key" : "Content-Type",
+        "value" : "application/json"
+      } ],
+      "body" : "{\"efxErrorCode\":1.5,\"description\":\"sample\"}"
+    }, {
+      "name" : "401 UnAuthorized",
+      "originalRequest" : {
+        "method" : "POST",
+        "description" : "Responses:\n- 200: OK\n- 400: Bad Request\n- 401: UnAuthorized\n- 404: Not Found\n- 415: Payload Format is in an Unsupported Format.\n- 422: Unprocessable Entity\n- 429: Exceeded the maximum number of requests within a specified time frame.\n- 500: Internal Server Error\n- 501: Not-implemented - Specified resource is not implemented.\n- 503: Service UnAvailable\n- 504: Gateway Timeout",
+        "header" : [ {
+          "key" : "efx-client-correlationId",
+          "value" : "{{efx-client-correlationId}}",
+          "type" : "text",
+          "disabled" : false,
+          "description" : "In addition to authentication headers, All requests must include the correlationId."
+        }, {
+          "key" : "Content-Type",
+          "value" : "application/json",
+          "type" : "text"
+        } ],
+        "body" : {
+          "mode" : "raw",
+          "raw" : "{\"tenantId\":\"equfiaxTest\",\"applicationId\":\"rome\",\"consumerId\":\"3e14c589921981bcaeb03e29a97a1023\",\"referenceTransactionId\":\"re555-899-aeb0373-54kgfgk\"}",
+          "options" : {
+            "raw" : {
+              "language" : "json"
+            }
+          }
+        },
+        "url" : {
+          "raw" : "{{baseUrl}}/initiate-token",
+          "host" : [ "{{baseUrl}}" ],
+          "path" : [ "initiate-token" ]
+        }
+      },
+      "status" : "UnAuthorized",
+      "code" : 401,
+      "_postman_previewlanguage" : "json",
+      "header" : [ {
+        "key" : "Content-Type",
+        "value" : "application/json"
+      } ],
+      "body" : "{\"efxErrorCode\":1.5,\"description\":\"sample\"}"
+    }, {
+      "name" : "404 Not Found",
+      "originalRequest" : {
+        "method" : "POST",
+        "description" : "Responses:\n- 200: OK\n- 400: Bad Request\n- 401: UnAuthorized\n- 404: Not Found\n- 415: Payload Format is in an Unsupported Format.\n- 422: Unprocessable Entity\n- 429: Exceeded the maximum number of requests within a specified time frame.\n- 500: Internal Server Error\n- 501: Not-implemented - Specified resource is not implemented.\n- 503: Service UnAvailable\n- 504: Gateway Timeout",
+        "header" : [ {
+          "key" : "efx-client-correlationId",
+          "value" : "{{efx-client-correlationId}}",
+          "type" : "text",
+          "disabled" : false,
+          "description" : "In addition to authentication headers, All requests must include the correlationId."
+        }, {
+          "key" : "Content-Type",
+          "value" : "application/json",
+          "type" : "text"
+        } ],
+        "body" : {
+          "mode" : "raw",
+          "raw" : "{\"tenantId\":\"equfiaxTest\",\"applicationId\":\"rome\",\"consumerId\":\"3e14c589921981bcaeb03e29a97a1023\",\"referenceTransactionId\":\"re555-899-aeb0373-54kgfgk\"}",
+          "options" : {
+            "raw" : {
+              "language" : "json"
+            }
+          }
+        },
+        "url" : {
+          "raw" : "{{baseUrl}}/initiate-token",
+          "host" : [ "{{baseUrl}}" ],
+          "path" : [ "initiate-token" ]
+        }
+      },
+      "status" : "Not Found",
+      "code" : 404,
+      "_postman_previewlanguage" : "json",
+      "header" : [ {
+        "key" : "Content-Type",
+        "value" : "application/json"
+      } ],
+      "body" : "{\"efxErrorCode\":1.5,\"description\":\"sample\"}"
+    }, {
+      "name" : "415 Payload Format is in an Unsupported Format.",
+      "originalRequest" : {
+        "method" : "POST",
+        "description" : "Responses:\n- 200: OK\n- 400: Bad Request\n- 401: UnAuthorized\n- 404: Not Found\n- 415: Payload Format is in an Unsupported Format.\n- 422: Unprocessable Entity\n- 429: Exceeded the maximum number of requests within a specified time frame.\n- 500: Internal Server Error\n- 501: Not-implemented - Specified resource is not implemented.\n- 503: Service UnAvailable\n- 504: Gateway Timeout",
+        "header" : [ {
+          "key" : "efx-client-correlationId",
+          "value" : "{{efx-client-correlationId}}",
+          "type" : "text",
+          "disabled" : false,
+          "description" : "In addition to authentication headers, All requests must include the correlationId."
+        }, {
+          "key" : "Content-Type",
+          "value" : "application/json",
+          "type" : "text"
+        } ],
+        "body" : {
+          "mode" : "raw",
+          "raw" : "{\"tenantId\":\"equfiaxTest\",\"applicationId\":\"rome\",\"consumerId\":\"3e14c589921981bcaeb03e29a97a1023\",\"referenceTransactionId\":\"re555-899-aeb0373-54kgfgk\"}",
+          "options" : {
+            "raw" : {
+              "language" : "json"
+            }
+          }
+        },
+        "url" : {
+          "raw" : "{{baseUrl}}/initiate-token",
+          "host" : [ "{{baseUrl}}" ],
+          "path" : [ "initiate-token" ]
+        }
+      },
+      "status" : "Payload Format is in an Unsupported Format.",
+      "code" : 415,
+      "_postman_previewlanguage" : "json",
+      "header" : [ {
+        "key" : "Content-Type",
+        "value" : "application/json"
+      } ],
+      "body" : "{\"efxErrorCode\":1.5,\"description\":\"sample\"}"
+    }, {
+      "name" : "422 Unprocessable Entity",
+      "originalRequest" : {
+        "method" : "POST",
+        "description" : "Responses:\n- 200: OK\n- 400: Bad Request\n- 401: UnAuthorized\n- 404: Not Found\n- 415: Payload Format is in an Unsupported Format.\n- 422: Unprocessable Entity\n- 429: Exceeded the maximum number of requests within a specified time frame.\n- 500: Internal Server Error\n- 501: Not-implemented - Specified resource is not implemented.\n- 503: Service UnAvailable\n- 504: Gateway Timeout",
+        "header" : [ {
+          "key" : "efx-client-correlationId",
+          "value" : "{{efx-client-correlationId}}",
+          "type" : "text",
+          "disabled" : false,
+          "description" : "In addition to authentication headers, All requests must include the correlationId."
+        }, {
+          "key" : "Content-Type",
+          "value" : "application/json",
+          "type" : "text"
+        } ],
+        "body" : {
+          "mode" : "raw",
+          "raw" : "{\"tenantId\":\"equfiaxTest\",\"applicationId\":\"rome\",\"consumerId\":\"3e14c589921981bcaeb03e29a97a1023\",\"referenceTransactionId\":\"re555-899-aeb0373-54kgfgk\"}",
+          "options" : {
+            "raw" : {
+              "language" : "json"
+            }
+          }
+        },
+        "url" : {
+          "raw" : "{{baseUrl}}/initiate-token",
+          "host" : [ "{{baseUrl}}" ],
+          "path" : [ "initiate-token" ]
+        }
+      },
+      "status" : "Unprocessable Entity",
+      "code" : 422,
+      "_postman_previewlanguage" : "json",
+      "header" : [ {
+        "key" : "Content-Type",
+        "value" : "application/json"
+      } ],
+      "body" : "{\"efxErrorCode\":422,\"description\":\"Please refer to additionalErrorDetails\",\"additionalErrorDetails\":{\"erroCode\":\"TFA_VALIDATION_ERROR\",\"developerMessage\":\"BAD Request\",\"errorType\":\"The field 'consumerID' should satisfy the condition: must not be null\"}}"
+    }, {
+      "name" : "429 Exceeded the maximum number of requests within a specified time frame.",
+      "originalRequest" : {
+        "method" : "POST",
+        "description" : "Responses:\n- 200: OK\n- 400: Bad Request\n- 401: UnAuthorized\n- 404: Not Found\n- 415: Payload Format is in an Unsupported Format.\n- 422: Unprocessable Entity\n- 429: Exceeded the maximum number of requests within a specified time frame.\n- 500: Internal Server Error\n- 501: Not-implemented - Specified resource is not implemented.\n- 503: Service UnAvailable\n- 504: Gateway Timeout",
+        "header" : [ {
+          "key" : "efx-client-correlationId",
+          "value" : "{{efx-client-correlationId}}",
+          "type" : "text",
+          "disabled" : false,
+          "description" : "In addition to authentication headers, All requests must include the correlationId."
+        }, {
+          "key" : "Content-Type",
+          "value" : "application/json",
+          "type" : "text"
+        } ],
+        "body" : {
+          "mode" : "raw",
+          "raw" : "{\"tenantId\":\"equfiaxTest\",\"applicationId\":\"rome\",\"consumerId\":\"3e14c589921981bcaeb03e29a97a1023\",\"referenceTransactionId\":\"re555-899-aeb0373-54kgfgk\"}",
+          "options" : {
+            "raw" : {
+              "language" : "json"
+            }
+          }
+        },
+        "url" : {
+          "raw" : "{{baseUrl}}/initiate-token",
+          "host" : [ "{{baseUrl}}" ],
+          "path" : [ "initiate-token" ]
+        }
+      },
+      "status" : "Exceeded the maximum number of requests within a specified time frame.",
+      "code" : 429,
+      "_postman_previewlanguage" : "json",
+      "header" : [ {
+        "key" : "Content-Type",
+        "value" : "application/json"
+      } ],
+      "body" : "{\"efxErrorCode\":1.5,\"description\":\"sample\"}"
+    }, {
+      "name" : "500 Internal Server Error",
+      "originalRequest" : {
+        "method" : "POST",
+        "description" : "Responses:\n- 200: OK\n- 400: Bad Request\n- 401: UnAuthorized\n- 404: Not Found\n- 415: Payload Format is in an Unsupported Format.\n- 422: Unprocessable Entity\n- 429: Exceeded the maximum number of requests within a specified time frame.\n- 500: Internal Server Error\n- 501: Not-implemented - Specified resource is not implemented.\n- 503: Service UnAvailable\n- 504: Gateway Timeout",
+        "header" : [ {
+          "key" : "efx-client-correlationId",
+          "value" : "{{efx-client-correlationId}}",
+          "type" : "text",
+          "disabled" : false,
+          "description" : "In addition to authentication headers, All requests must include the correlationId."
+        }, {
+          "key" : "Content-Type",
+          "value" : "application/json",
+          "type" : "text"
+        } ],
+        "body" : {
+          "mode" : "raw",
+          "raw" : "{\"tenantId\":\"equfiaxTest\",\"applicationId\":\"rome\",\"consumerId\":\"3e14c589921981bcaeb03e29a97a1023\",\"referenceTransactionId\":\"re555-899-aeb0373-54kgfgk\"}",
+          "options" : {
+            "raw" : {
+              "language" : "json"
+            }
+          }
+        },
+        "url" : {
+          "raw" : "{{baseUrl}}/initiate-token",
+          "host" : [ "{{baseUrl}}" ],
+          "path" : [ "initiate-token" ]
+        }
+      },
+      "status" : "Internal Server Error",
+      "code" : 500,
+      "_postman_previewlanguage" : "json",
+      "header" : [ {
+        "key" : "Content-Type",
+        "value" : "application/json"
+      } ],
+      "body" : "{\"efxErrorCode\":1.5,\"description\":\"sample\"}"
+    }, {
+      "name" : "501 Not-implemented - Specified resource is not implemented.",
+      "originalRequest" : {
+        "method" : "POST",
+        "description" : "Responses:\n- 200: OK\n- 400: Bad Request\n- 401: UnAuthorized\n- 404: Not Found\n- 415: Payload Format is in an Unsupported Format.\n- 422: Unprocessable Entity\n- 429: Exceeded the maximum number of requests within a specified time frame.\n- 500: Internal Server Error\n- 501: Not-implemented - Specified resource is not implemented.\n- 503: Service UnAvailable\n- 504: Gateway Timeout",
+        "header" : [ {
+          "key" : "efx-client-correlationId",
+          "value" : "{{efx-client-correlationId}}",
+          "type" : "text",
+          "disabled" : false,
+          "description" : "In addition to authentication headers, All requests must include the correlationId."
+        }, {
+          "key" : "Content-Type",
+          "value" : "application/json",
+          "type" : "text"
+        } ],
+        "body" : {
+          "mode" : "raw",
+          "raw" : "{\"tenantId\":\"equfiaxTest\",\"applicationId\":\"rome\",\"consumerId\":\"3e14c589921981bcaeb03e29a97a1023\",\"referenceTransactionId\":\"re555-899-aeb0373-54kgfgk\"}",
+          "options" : {
+            "raw" : {
+              "language" : "json"
+            }
+          }
+        },
+        "url" : {
+          "raw" : "{{baseUrl}}/initiate-token",
+          "host" : [ "{{baseUrl}}" ],
+          "path" : [ "initiate-token" ]
+        }
+      },
+      "status" : "Not-implemented - Specified resource is not implemented.",
+      "code" : 501,
+      "_postman_previewlanguage" : "json",
+      "header" : [ {
+        "key" : "Content-Type",
+        "value" : "application/json"
+      } ],
+      "body" : "{\"efxErrorCode\":1.5,\"description\":\"sample\"}"
+    }, {
+      "name" : "503 Service UnAvailable",
+      "originalRequest" : {
+        "method" : "POST",
+        "description" : "Responses:\n- 200: OK\n- 400: Bad Request\n- 401: UnAuthorized\n- 404: Not Found\n- 415: Payload Format is in an Unsupported Format.\n- 422: Unprocessable Entity\n- 429: Exceeded the maximum number of requests within a specified time frame.\n- 500: Internal Server Error\n- 501: Not-implemented - Specified resource is not implemented.\n- 503: Service UnAvailable\n- 504: Gateway Timeout",
+        "header" : [ {
+          "key" : "efx-client-correlationId",
+          "value" : "{{efx-client-correlationId}}",
+          "type" : "text",
+          "disabled" : false,
+          "description" : "In addition to authentication headers, All requests must include the correlationId."
+        }, {
+          "key" : "Content-Type",
+          "value" : "application/json",
+          "type" : "text"
+        } ],
+        "body" : {
+          "mode" : "raw",
+          "raw" : "{\"tenantId\":\"equfiaxTest\",\"applicationId\":\"rome\",\"consumerId\":\"3e14c589921981bcaeb03e29a97a1023\",\"referenceTransactionId\":\"re555-899-aeb0373-54kgfgk\"}",
+          "options" : {
+            "raw" : {
+              "language" : "json"
+            }
+          }
+        },
+        "url" : {
+          "raw" : "{{baseUrl}}/initiate-token",
+          "host" : [ "{{baseUrl}}" ],
+          "path" : [ "initiate-token" ]
+        }
+      },
+      "status" : "Service UnAvailable",
+      "code" : 503,
+      "_postman_previewlanguage" : "json",
+      "header" : [ {
+        "key" : "Content-Type",
+        "value" : "application/json"
+      } ],
+      "body" : "{\"efxErrorCode\":1.5,\"description\":\"sample\"}"
+    }, {
+      "name" : "504 Gateway Timeout",
+      "originalRequest" : {
+        "method" : "POST",
+        "description" : "Responses:\n- 200: OK\n- 400: Bad Request\n- 401: UnAuthorized\n- 404: Not Found\n- 415: Payload Format is in an Unsupported Format.\n- 422: Unprocessable Entity\n- 429: Exceeded the maximum number of requests within a specified time frame.\n- 500: Internal Server Error\n- 501: Not-implemented - Specified resource is not implemented.\n- 503: Service UnAvailable\n- 504: Gateway Timeout",
+        "header" : [ {
+          "key" : "efx-client-correlationId",
+          "value" : "{{efx-client-correlationId}}",
+          "type" : "text",
+          "disabled" : false,
+          "description" : "In addition to authentication headers, All requests must include the correlationId."
+        }, {
+          "key" : "Content-Type",
+          "value" : "application/json",
+          "type" : "text"
+        } ],
+        "body" : {
+          "mode" : "raw",
+          "raw" : "{\"tenantId\":\"equfiaxTest\",\"applicationId\":\"rome\",\"consumerId\":\"3e14c589921981bcaeb03e29a97a1023\",\"referenceTransactionId\":\"re555-899-aeb0373-54kgfgk\"}",
+          "options" : {
+            "raw" : {
+              "language" : "json"
+            }
+          }
+        },
+        "url" : {
+          "raw" : "{{baseUrl}}/initiate-token",
+          "host" : [ "{{baseUrl}}" ],
+          "path" : [ "initiate-token" ]
+        }
+      },
+      "status" : "Gateway Timeout",
+      "code" : 504,
+      "_postman_previewlanguage" : "json",
+      "header" : [ {
+        "key" : "Content-Type",
+        "value" : "application/json"
+      } ],
+      "body" : "{\"efxErrorCode\":1.5,\"description\":\"sample\"}"
+    } ]
+  }, {
+    "name" : "Standalone-Document-Verification-API",
+    "request" : {
+      "method" : "POST",
+      "description" : "Responses:\n- 200: OK\n- 400: Bad Request\n- 401: UnAuthorized\n- 404: Not Found\n- 415: Payload Format is in an Unsupported Format.\n- 422: Unprocessable Entity\n- 429: Exceeded the maximum number of requests within a specified time frame.\n- 500: Internal Server Error\n- 501: Not-implemented - Specified resource is not implemented.\n- 503: Service UnAvailable\n- 504: Gateway Timeout",
+      "header" : [ {
+        "key" : "efx-client-correlationId",
+        "value" : "{{efx-client-correlationId}}",
+        "type" : "text",
+        "disabled" : false,
+        "description" : "efx-client-correlationId"
+      }, {
+        "key" : "Content-Type",
+        "value" : "application/json",
+        "type" : "text"
+      } ],
+      "body" : {
+        "mode" : "raw",
+        "raw" : "{\"tenantId\":\"sample\",\"applicationId\":\"sample\",\"consumerId\":\"sample\",\"referenceTransactionId\":\"sample\",\"data\":{\"documentVerification\":{\"documentFront\":\"sample\",\"documentBack\":\"sample\",\"selfieImage\":\"sample\"}}}",
+        "options" : {
+          "raw" : {
+            "language" : "json"
+          }
+        }
+      },
+      "url" : {
+        "raw" : "{{baseUrl}}/image-verification",
+        "host" : [ "{{baseUrl}}" ],
+        "path" : [ "image-verification" ]
+      }
+    },
+    "response" : [ {
+      "name" : "200 OK",
+      "originalRequest" : {
+        "method" : "POST",
+        "description" : "Responses:\n- 200: OK\n- 400: Bad Request\n- 401: UnAuthorized\n- 404: Not Found\n- 415: Payload Format is in an Unsupported Format.\n- 422: Unprocessable Entity\n- 429: Exceeded the maximum number of requests within a specified time frame.\n- 500: Internal Server Error\n- 501: Not-implemented - Specified resource is not implemented.\n- 503: Service UnAvailable\n- 504: Gateway Timeout",
+        "header" : [ {
+          "key" : "efx-client-correlationId",
+          "value" : "{{efx-client-correlationId}}",
+          "type" : "text",
+          "disabled" : false,
+          "description" : "efx-client-correlationId"
+        }, {
+          "key" : "Content-Type",
+          "value" : "application/json",
+          "type" : "text"
+        } ],
+        "body" : {
+          "mode" : "raw",
+          "raw" : "{\"tenantId\":\"sample\",\"applicationId\":\"sample\",\"consumerId\":\"sample\",\"referenceTransactionId\":\"sample\",\"data\":{\"documentVerification\":{\"documentFront\":\"sample\",\"documentBack\":\"sample\",\"selfieImage\":\"sample\"}}}",
+          "options" : {
+            "raw" : {
+              "language" : "json"
+            }
+          }
+        },
+        "url" : {
+          "raw" : "{{baseUrl}}/image-verification",
+          "host" : [ "{{baseUrl}}" ],
+          "path" : [ "image-verification" ]
+        }
+      },
+      "status" : "OK",
+      "code" : 200,
+      "_postman_previewlanguage" : "json",
+      "header" : [ {
+        "key" : "Content-Type",
+        "value" : "application/json"
+      } ],
+      "body" : "{\"consumerId\":\"sample\",\"referenceTransactionId\":\"sample\",\"timestamp\":\"sample\",\"details\":[{\"key\":\"documentTrust\",\"value\":\"Y\"}]}"
+    }, {
+      "name" : "400 Bad Request",
+      "originalRequest" : {
+        "method" : "POST",
+        "description" : "Responses:\n- 200: OK\n- 400: Bad Request\n- 401: UnAuthorized\n- 404: Not Found\n- 415: Payload Format is in an Unsupported Format.\n- 422: Unprocessable Entity\n- 429: Exceeded the maximum number of requests within a specified time frame.\n- 500: Internal Server Error\n- 501: Not-implemented - Specified resource is not implemented.\n- 503: Service UnAvailable\n- 504: Gateway Timeout",
+        "header" : [ {
+          "key" : "efx-client-correlationId",
+          "value" : "{{efx-client-correlationId}}",
+          "type" : "text",
+          "disabled" : false,
+          "description" : "efx-client-correlationId"
+        }, {
+          "key" : "Content-Type",
+          "value" : "application/json",
+          "type" : "text"
+        } ],
+        "body" : {
+          "mode" : "raw",
+          "raw" : "{\"tenantId\":\"sample\",\"applicationId\":\"sample\",\"consumerId\":\"sample\",\"referenceTransactionId\":\"sample\",\"data\":{\"documentVerification\":{\"documentFront\":\"sample\",\"documentBack\":\"sample\",\"selfieImage\":\"sample\"}}}",
+          "options" : {
+            "raw" : {
+              "language" : "json"
+            }
+          }
+        },
+        "url" : {
+          "raw" : "{{baseUrl}}/image-verification",
+          "host" : [ "{{baseUrl}}" ],
+          "path" : [ "image-verification" ]
+        }
+      },
+      "status" : "Bad Request",
+      "code" : 400,
+      "_postman_previewlanguage" : "json",
+      "header" : [ {
+        "key" : "Content-Type",
+        "value" : "application/json"
+      } ],
+      "body" : "{\"efxErrorCode\":1.5,\"description\":\"sample\"}"
+    }, {
+      "name" : "401 UnAuthorized",
+      "originalRequest" : {
+        "method" : "POST",
+        "description" : "Responses:\n- 200: OK\n- 400: Bad Request\n- 401: UnAuthorized\n- 404: Not Found\n- 415: Payload Format is in an Unsupported Format.\n- 422: Unprocessable Entity\n- 429: Exceeded the maximum number of requests within a specified time frame.\n- 500: Internal Server Error\n- 501: Not-implemented - Specified resource is not implemented.\n- 503: Service UnAvailable\n- 504: Gateway Timeout",
+        "header" : [ {
+          "key" : "efx-client-correlationId",
+          "value" : "{{efx-client-correlationId}}",
+          "type" : "text",
+          "disabled" : false,
+          "description" : "efx-client-correlationId"
+        }, {
+          "key" : "Content-Type",
+          "value" : "application/json",
+          "type" : "text"
+        } ],
+        "body" : {
+          "mode" : "raw",
+          "raw" : "{\"tenantId\":\"sample\",\"applicationId\":\"sample\",\"consumerId\":\"sample\",\"referenceTransactionId\":\"sample\",\"data\":{\"documentVerification\":{\"documentFront\":\"sample\",\"documentBack\":\"sample\",\"selfieImage\":\"sample\"}}}",
+          "options" : {
+            "raw" : {
+              "language" : "json"
+            }
+          }
+        },
+        "url" : {
+          "raw" : "{{baseUrl}}/image-verification",
+          "host" : [ "{{baseUrl}}" ],
+          "path" : [ "image-verification" ]
+        }
+      },
+      "status" : "UnAuthorized",
+      "code" : 401,
+      "_postman_previewlanguage" : "json",
+      "header" : [ {
+        "key" : "Content-Type",
+        "value" : "application/json"
+      } ],
+      "body" : "{\"efxErrorCode\":1.5,\"description\":\"sample\"}"
+    }, {
+      "name" : "404 Not Found",
+      "originalRequest" : {
+        "method" : "POST",
+        "description" : "Responses:\n- 200: OK\n- 400: Bad Request\n- 401: UnAuthorized\n- 404: Not Found\n- 415: Payload Format is in an Unsupported Format.\n- 422: Unprocessable Entity\n- 429: Exceeded the maximum number of requests within a specified time frame.\n- 500: Internal Server Error\n- 501: Not-implemented - Specified resource is not implemented.\n- 503: Service UnAvailable\n- 504: Gateway Timeout",
+        "header" : [ {
+          "key" : "efx-client-correlationId",
+          "value" : "{{efx-client-correlationId}}",
+          "type" : "text",
+          "disabled" : false,
+          "description" : "efx-client-correlationId"
+        }, {
+          "key" : "Content-Type",
+          "value" : "application/json",
+          "type" : "text"
+        } ],
+        "body" : {
+          "mode" : "raw",
+          "raw" : "{\"tenantId\":\"sample\",\"applicationId\":\"sample\",\"consumerId\":\"sample\",\"referenceTransactionId\":\"sample\",\"data\":{\"documentVerification\":{\"documentFront\":\"sample\",\"documentBack\":\"sample\",\"selfieImage\":\"sample\"}}}",
+          "options" : {
+            "raw" : {
+              "language" : "json"
+            }
+          }
+        },
+        "url" : {
+          "raw" : "{{baseUrl}}/image-verification",
+          "host" : [ "{{baseUrl}}" ],
+          "path" : [ "image-verification" ]
+        }
+      },
+      "status" : "Not Found",
+      "code" : 404,
+      "_postman_previewlanguage" : "json",
+      "header" : [ {
+        "key" : "Content-Type",
+        "value" : "application/json"
+      } ],
+      "body" : "{\"efxErrorCode\":1.5,\"description\":\"sample\"}"
+    }, {
+      "name" : "415 Payload Format is in an Unsupported Format.",
+      "originalRequest" : {
+        "method" : "POST",
+        "description" : "Responses:\n- 200: OK\n- 400: Bad Request\n- 401: UnAuthorized\n- 404: Not Found\n- 415: Payload Format is in an Unsupported Format.\n- 422: Unprocessable Entity\n- 429: Exceeded the maximum number of requests within a specified time frame.\n- 500: Internal Server Error\n- 501: Not-implemented - Specified resource is not implemented.\n- 503: Service UnAvailable\n- 504: Gateway Timeout",
+        "header" : [ {
+          "key" : "efx-client-correlationId",
+          "value" : "{{efx-client-correlationId}}",
+          "type" : "text",
+          "disabled" : false,
+          "description" : "efx-client-correlationId"
+        }, {
+          "key" : "Content-Type",
+          "value" : "application/json",
+          "type" : "text"
+        } ],
+        "body" : {
+          "mode" : "raw",
+          "raw" : "{\"tenantId\":\"sample\",\"applicationId\":\"sample\",\"consumerId\":\"sample\",\"referenceTransactionId\":\"sample\",\"data\":{\"documentVerification\":{\"documentFront\":\"sample\",\"documentBack\":\"sample\",\"selfieImage\":\"sample\"}}}",
+          "options" : {
+            "raw" : {
+              "language" : "json"
+            }
+          }
+        },
+        "url" : {
+          "raw" : "{{baseUrl}}/image-verification",
+          "host" : [ "{{baseUrl}}" ],
+          "path" : [ "image-verification" ]
+        }
+      },
+      "status" : "Payload Format is in an Unsupported Format.",
+      "code" : 415,
+      "_postman_previewlanguage" : "json",
+      "header" : [ {
+        "key" : "Content-Type",
+        "value" : "application/json"
+      } ],
+      "body" : "{\"efxErrorCode\":1.5,\"description\":\"sample\"}"
+    }, {
+      "name" : "422 Unprocessable Entity",
+      "originalRequest" : {
+        "method" : "POST",
+        "description" : "Responses:\n- 200: OK\n- 400: Bad Request\n- 401: UnAuthorized\n- 404: Not Found\n- 415: Payload Format is in an Unsupported Format.\n- 422: Unprocessable Entity\n- 429: Exceeded the maximum number of requests within a specified time frame.\n- 500: Internal Server Error\n- 501: Not-implemented - Specified resource is not implemented.\n- 503: Service UnAvailable\n- 504: Gateway Timeout",
+        "header" : [ {
+          "key" : "efx-client-correlationId",
+          "value" : "{{efx-client-correlationId}}",
+          "type" : "text",
+          "disabled" : false,
+          "description" : "efx-client-correlationId"
+        }, {
+          "key" : "Content-Type",
+          "value" : "application/json",
+          "type" : "text"
+        } ],
+        "body" : {
+          "mode" : "raw",
+          "raw" : "{\"tenantId\":\"sample\",\"applicationId\":\"sample\",\"consumerId\":\"sample\",\"referenceTransactionId\":\"sample\",\"data\":{\"documentVerification\":{\"documentFront\":\"sample\",\"documentBack\":\"sample\",\"selfieImage\":\"sample\"}}}",
+          "options" : {
+            "raw" : {
+              "language" : "json"
+            }
+          }
+        },
+        "url" : {
+          "raw" : "{{baseUrl}}/image-verification",
+          "host" : [ "{{baseUrl}}" ],
+          "path" : [ "image-verification" ]
+        }
+      },
+      "status" : "Unprocessable Entity",
+      "code" : 422,
+      "_postman_previewlanguage" : "json",
+      "header" : [ {
+        "key" : "Content-Type",
+        "value" : "application/json"
+      } ],
+      "body" : "{\"efxErrorCode\":422,\"description\":\"Please refer to additionalErrorDetails\",\"additionalErrorDetails\":{\"erroCode\":\"TFA_VALIDATION_ERROR\",\"developerMessage\":\"BAD Request\",\"errorType\":\"The field 'consumerID' should satisfy the condition: must not be null\"}}"
+    }, {
+      "name" : "429 Exceeded the maximum number of requests within a specified time frame.",
+      "originalRequest" : {
+        "method" : "POST",
+        "description" : "Responses:\n- 200: OK\n- 400: Bad Request\n- 401: UnAuthorized\n- 404: Not Found\n- 415: Payload Format is in an Unsupported Format.\n- 422: Unprocessable Entity\n- 429: Exceeded the maximum number of requests within a specified time frame.\n- 500: Internal Server Error\n- 501: Not-implemented - Specified resource is not implemented.\n- 503: Service UnAvailable\n- 504: Gateway Timeout",
+        "header" : [ {
+          "key" : "efx-client-correlationId",
+          "value" : "{{efx-client-correlationId}}",
+          "type" : "text",
+          "disabled" : false,
+          "description" : "efx-client-correlationId"
+        }, {
+          "key" : "Content-Type",
+          "value" : "application/json",
+          "type" : "text"
+        } ],
+        "body" : {
+          "mode" : "raw",
+          "raw" : "{\"tenantId\":\"sample\",\"applicationId\":\"sample\",\"consumerId\":\"sample\",\"referenceTransactionId\":\"sample\",\"data\":{\"documentVerification\":{\"documentFront\":\"sample\",\"documentBack\":\"sample\",\"selfieImage\":\"sample\"}}}",
+          "options" : {
+            "raw" : {
+              "language" : "json"
+            }
+          }
+        },
+        "url" : {
+          "raw" : "{{baseUrl}}/image-verification",
+          "host" : [ "{{baseUrl}}" ],
+          "path" : [ "image-verification" ]
+        }
+      },
+      "status" : "Exceeded the maximum number of requests within a specified time frame.",
+      "code" : 429,
+      "_postman_previewlanguage" : "json",
+      "header" : [ {
+        "key" : "Content-Type",
+        "value" : "application/json"
+      } ],
+      "body" : "{\"efxErrorCode\":1.5,\"description\":\"sample\"}"
+    }, {
+      "name" : "500 Internal Server Error",
+      "originalRequest" : {
+        "method" : "POST",
+        "description" : "Responses:\n- 200: OK\n- 400: Bad Request\n- 401: UnAuthorized\n- 404: Not Found\n- 415: Payload Format is in an Unsupported Format.\n- 422: Unprocessable Entity\n- 429: Exceeded the maximum number of requests within a specified time frame.\n- 500: Internal Server Error\n- 501: Not-implemented - Specified resource is not implemented.\n- 503: Service UnAvailable\n- 504: Gateway Timeout",
+        "header" : [ {
+          "key" : "efx-client-correlationId",
+          "value" : "{{efx-client-correlationId}}",
+          "type" : "text",
+          "disabled" : false,
+          "description" : "efx-client-correlationId"
+        }, {
+          "key" : "Content-Type",
+          "value" : "application/json",
+          "type" : "text"
+        } ],
+        "body" : {
+          "mode" : "raw",
+          "raw" : "{\"tenantId\":\"sample\",\"applicationId\":\"sample\",\"consumerId\":\"sample\",\"referenceTransactionId\":\"sample\",\"data\":{\"documentVerification\":{\"documentFront\":\"sample\",\"documentBack\":\"sample\",\"selfieImage\":\"sample\"}}}",
+          "options" : {
+            "raw" : {
+              "language" : "json"
+            }
+          }
+        },
+        "url" : {
+          "raw" : "{{baseUrl}}/image-verification",
+          "host" : [ "{{baseUrl}}" ],
+          "path" : [ "image-verification" ]
+        }
+      },
+      "status" : "Internal Server Error",
+      "code" : 500,
+      "_postman_previewlanguage" : "json",
+      "header" : [ {
+        "key" : "Content-Type",
+        "value" : "application/json"
+      } ],
+      "body" : "{\"efxErrorCode\":1.5,\"description\":\"sample\"}"
+    }, {
+      "name" : "501 Not-implemented - Specified resource is not implemented.",
+      "originalRequest" : {
+        "method" : "POST",
+        "description" : "Responses:\n- 200: OK\n- 400: Bad Request\n- 401: UnAuthorized\n- 404: Not Found\n- 415: Payload Format is in an Unsupported Format.\n- 422: Unprocessable Entity\n- 429: Exceeded the maximum number of requests within a specified time frame.\n- 500: Internal Server Error\n- 501: Not-implemented - Specified resource is not implemented.\n- 503: Service UnAvailable\n- 504: Gateway Timeout",
+        "header" : [ {
+          "key" : "efx-client-correlationId",
+          "value" : "{{efx-client-correlationId}}",
+          "type" : "text",
+          "disabled" : false,
+          "description" : "efx-client-correlationId"
+        }, {
+          "key" : "Content-Type",
+          "value" : "application/json",
+          "type" : "text"
+        } ],
+        "body" : {
+          "mode" : "raw",
+          "raw" : "{\"tenantId\":\"sample\",\"applicationId\":\"sample\",\"consumerId\":\"sample\",\"referenceTransactionId\":\"sample\",\"data\":{\"documentVerification\":{\"documentFront\":\"sample\",\"documentBack\":\"sample\",\"selfieImage\":\"sample\"}}}",
+          "options" : {
+            "raw" : {
+              "language" : "json"
+            }
+          }
+        },
+        "url" : {
+          "raw" : "{{baseUrl}}/image-verification",
+          "host" : [ "{{baseUrl}}" ],
+          "path" : [ "image-verification" ]
+        }
+      },
+      "status" : "Not-implemented - Specified resource is not implemented.",
+      "code" : 501,
+      "_postman_previewlanguage" : "json",
+      "header" : [ {
+        "key" : "Content-Type",
+        "value" : "application/json"
+      } ],
+      "body" : "{\"efxErrorCode\":1.5,\"description\":\"sample\"}"
+    }, {
+      "name" : "503 Service UnAvailable",
+      "originalRequest" : {
+        "method" : "POST",
+        "description" : "Responses:\n- 200: OK\n- 400: Bad Request\n- 401: UnAuthorized\n- 404: Not Found\n- 415: Payload Format is in an Unsupported Format.\n- 422: Unprocessable Entity\n- 429: Exceeded the maximum number of requests within a specified time frame.\n- 500: Internal Server Error\n- 501: Not-implemented - Specified resource is not implemented.\n- 503: Service UnAvailable\n- 504: Gateway Timeout",
+        "header" : [ {
+          "key" : "efx-client-correlationId",
+          "value" : "{{efx-client-correlationId}}",
+          "type" : "text",
+          "disabled" : false,
+          "description" : "efx-client-correlationId"
+        }, {
+          "key" : "Content-Type",
+          "value" : "application/json",
+          "type" : "text"
+        } ],
+        "body" : {
+          "mode" : "raw",
+          "raw" : "{\"tenantId\":\"sample\",\"applicationId\":\"sample\",\"consumerId\":\"sample\",\"referenceTransactionId\":\"sample\",\"data\":{\"documentVerification\":{\"documentFront\":\"sample\",\"documentBack\":\"sample\",\"selfieImage\":\"sample\"}}}",
+          "options" : {
+            "raw" : {
+              "language" : "json"
+            }
+          }
+        },
+        "url" : {
+          "raw" : "{{baseUrl}}/image-verification",
+          "host" : [ "{{baseUrl}}" ],
+          "path" : [ "image-verification" ]
+        }
+      },
+      "status" : "Service UnAvailable",
+      "code" : 503,
+      "_postman_previewlanguage" : "json",
+      "header" : [ {
+        "key" : "Content-Type",
+        "value" : "application/json"
+      } ],
+      "body" : "{\"efxErrorCode\":1.5,\"description\":\"sample\"}"
+    }, {
+      "name" : "504 Gateway Timeout",
+      "originalRequest" : {
+        "method" : "POST",
+        "description" : "Responses:\n- 200: OK\n- 400: Bad Request\n- 401: UnAuthorized\n- 404: Not Found\n- 415: Payload Format is in an Unsupported Format.\n- 422: Unprocessable Entity\n- 429: Exceeded the maximum number of requests within a specified time frame.\n- 500: Internal Server Error\n- 501: Not-implemented - Specified resource is not implemented.\n- 503: Service UnAvailable\n- 504: Gateway Timeout",
+        "header" : [ {
+          "key" : "efx-client-correlationId",
+          "value" : "{{efx-client-correlationId}}",
+          "type" : "text",
+          "disabled" : false,
+          "description" : "efx-client-correlationId"
+        }, {
+          "key" : "Content-Type",
+          "value" : "application/json",
+          "type" : "text"
+        } ],
+        "body" : {
+          "mode" : "raw",
+          "raw" : "{\"tenantId\":\"sample\",\"applicationId\":\"sample\",\"consumerId\":\"sample\",\"referenceTransactionId\":\"sample\",\"data\":{\"documentVerification\":{\"documentFront\":\"sample\",\"documentBack\":\"sample\",\"selfieImage\":\"sample\"}}}",
+          "options" : {
+            "raw" : {
+              "language" : "json"
+            }
+          }
+        },
+        "url" : {
+          "raw" : "{{baseUrl}}/image-verification",
+          "host" : [ "{{baseUrl}}" ],
+          "path" : [ "image-verification" ]
+        }
+      },
+      "status" : "Gateway Timeout",
+      "code" : 504,
+      "_postman_previewlanguage" : "json",
+      "header" : [ {
+        "key" : "Content-Type",
+        "value" : "application/json"
+      } ],
+      "body" : "{\"efxErrorCode\":1.5,\"description\":\"sample\"}"
+    } ]
+  } ]
+}
