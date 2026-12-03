@@ -17,8 +17,10 @@
   </Set>
   <Remove>
     <Headers>
-      <!-- Remove headers that should not reach the backend -->
-      <Header name="Authorization"/>  <!-- Auth already verified upstream -->
+      <!-- Remove headers that should not reach the backend. Authorization is deliberately not listed: it is set
+           above to the backend token, and removing it in the same policy can strip that token again (the backend
+           then answers 401 "Full authentication is required"). The Apigee token was already stripped by
+           AM-SetAuthContext. -->
       <Header name="x-forwarded-for"/>
       <Header name="x-forwarded-host"/>
       <Header name="x-forwarded-proto"/>
