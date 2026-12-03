@@ -24,7 +24,9 @@
   <Flows/>
 
   <HTTPTargetConnection>
-    <URL>https://global-document-verification-spipnh6wiq-uc.a.run.app</URL>
+    <!-- The backend serves its operations under this path. Apigee appends only the path after the proxy base path
+         (e.g. /initiate), so without it the backend is called at /initiate and answers 404. -->
+    <URL>https://global-document-verification-spipnh6wiq-uc.a.run.app/business/global-docs-verification/v1</URL>
     <Properties>
       <!-- Connection keep-alive -->
       <Property name="keepalive.timeout.millis">60000</Property>
