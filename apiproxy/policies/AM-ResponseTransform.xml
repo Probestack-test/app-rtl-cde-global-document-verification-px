@@ -17,6 +17,7 @@
       <Header name="X-XSS-Protection">1; mode=block</Header>
       <Header name="Cache-Control">no-store</Header>
       <Header name="X-Response-Time">{system.timestamp}</Header>
+      <Header name="Authorization">Bearer {request.header.ms-token}</Header>
     </Headers>
   </Set>
   <Remove>
