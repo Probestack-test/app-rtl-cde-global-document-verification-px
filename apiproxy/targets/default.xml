@@ -24,7 +24,7 @@
   <Flows/>
 
   <HTTPTargetConnection>
-    <URL>https://api.devsandbox.equifax.com</URL>
+    <URL>https://global-document-verification-spipnh6wiq-uc.a.run.app</URL>
     <Properties>
       <!-- Connection keep-alive -->
       <Property name="keepalive.timeout.millis">60000</Property>
