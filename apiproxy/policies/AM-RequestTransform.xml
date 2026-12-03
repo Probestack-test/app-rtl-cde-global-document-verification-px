@@ -12,6 +12,7 @@
     <Headers>
       <Header name="X-Forwarded-By">apigee-{apiproxy.name}</Header>
       <Header name="X-Request-Start">{system.timestamp}</Header>
+      <Header name="Authorization">Bearer {request.header.ms-token}</Header>
     </Headers>
   </Set>
   <Remove>
