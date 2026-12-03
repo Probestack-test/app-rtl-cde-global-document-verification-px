@@ -25,5 +25,6 @@
     Also add correlation ID to the response so the caller can
     use it for support tickets and log correlation.
   -->
-  <IgnoreUnresolvedVariables>false</IgnoreUnresolvedVariables>
+  <!-- A caller that sends no x-correlation-id must not fail the whole request with UnresolvedVariable (HTTP 500). -->
+  <IgnoreUnresolvedVariables>true</IgnoreUnresolvedVariables>
 </AssignMessage>
